@@ -53,9 +53,10 @@ export function say(key: string, show = true): Promise<boolean> {
   })
 }
 export const quiet = () => new Promise<void>((r) => (current ? waiters.add(r) : r()))
-/** Đọc lần lượt; nếu bé bấm Nghe lại giữa chừng thì chờ im rồi đi tiếp. */
-export async function sayAll(keys: string[], alive: () => boolean) {
-  for (const k of keys) {
+/** Đọc lần lượt; nếu bé bấm Nghe lại giữa chừng thì chờ im rồi đi tiếp. `gap`: số mili giây nghỉ giữa hai câu. */
+export async function sayAll(keys: string[], alive: () => boolean, gap = 0) {
+  for (const [i, k] of keys.entries()) {
+    if (gap && i) { await new Promise((r) => setTimeout(r, gap)); await quiet() }
     if (!alive()) return false
     if (!(await say(k))) await quiet()
   }

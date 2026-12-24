@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte'
   import { go, openLetter, ui } from '../lib/app.svelte.ts'
-  import { say, sayAll, sfx, voice } from '../lib/audio.svelte.ts'
+  import { say, sayAll, sfx } from '../lib/audio.svelte.ts'
   import { slide } from '../lib/fx.ts'
   import { lessons, letterOf, letters } from '../lib/content.ts'
   import { currentLesson, isLit, saved, starsOf } from '../lib/progress.svelte.ts'
@@ -30,7 +30,6 @@
     const p = page + d
     if (p < 0 || p >= pages.length) return
     way = d; page = p; sfx('cham')
-    if (!voice.speaking) say('chung/chon-nha')
   }
   let sx = 0, swiped = false
   const down = (e: PointerEvent) => { sx = e.clientX; swiped = false }

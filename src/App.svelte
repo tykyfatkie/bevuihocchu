@@ -22,7 +22,7 @@
     if (!voice.speaking) {
       ui.nudge = true
       const at = location.hash
-      await sayAll(voice.key === 'chung/cho-sang' ? [voice.key] : [voice.key, 'chung/cho-sang'].filter(Boolean), () => ui.nudge && location.hash === at)
+      await sayAll(voice.key === 'chung/cho-sang' ? [voice.key] : [voice.key, 'chung/cho-sang'].filter(Boolean), () => ui.nudge && location.hash === at, 1000)
     }
     rest()
   }

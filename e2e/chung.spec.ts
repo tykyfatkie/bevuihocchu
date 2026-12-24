@@ -1,8 +1,8 @@
 import { expect, test, type Page } from '@playwright/test'
 import { data, hurry, open, settled, start } from './play.ts'
 
-type Ev = { type: string; key: string }
-const spy = (p: Page) => p.addInitScript(() => { const w = window as unknown as { ev: unknown[] }; w.ev = []; addEventListener('bvhc:voice', (e) => w.ev.push((e as CustomEvent).detail)) })
+type Ev = { type: string; key: string; t: number }
+const spy = (p: Page) => p.addInitScript(() => { const w = window as unknown as { ev: unknown[] }; w.ev = []; addEventListener('bvhc:voice', (e) => w.ev.push({ ...(e as CustomEvent).detail, t: performance.now() })) })
 const events = (p: Page) => p.evaluate(() => (window as unknown as { ev: Ev[] }).ev)
 
 test('Nghe lại phát đúng câu đang hiện', async ({ page }) => {
@@ -88,4 +88,18 @@ test('rê chuột thì thẻ nhô lên, rời ra thì về cũ', async ({ page }
   await start(page); await open(page, 'm', 3); const b = page.getByRole('button', { name: 'Mèo' })
   await b.hover(); await expect(b).toHaveCSS('scale', '1.06')
   await page.mouse.move(5, 5); await expect(b).toHaveCSS('scale', '1')
+})
+test('lật trang dãy nhà thì không đọc lại câu hỏi', async ({ page }) => {
+  await spy(page); await start(page); await open(page, 'm', 3)
+  await page.evaluate(() => { location.hash = '#/nha' }); await settled(page)
+  await page.mouse.click(5, 5) // đếm lại 8 giây, để lời nhắc không chen vào lúc đo
+  await expect.poll(async () => (await events(page)).at(-1)).toMatchObject({ type: 'end', key: 'chung/chon-nha' })
+  const n = (await events(page)).length
+  await page.getByRole('button', { name: 'Dãy nhà sau' }).click(); await page.waitForTimeout(700)
+  expect((await events(page)).length).toBe(n)
+})
+test('lời nhắc nghỉ một nhịp rồi mới đọc câu chỗ đang sáng', async ({ page }) => {
+  await hurry(page, 4); await spy(page); await start(page); await open(page, 'm', 3)
+  const sang = async () => { const e = await events(page), i = e.findIndex((x) => x.key === 'chung/cho-sang'); return i < 1 ? 0 : e[i].t - e[i - 1].t }
+  await expect.poll(sang, { timeout: 20_000 }).toBeGreaterThan(230) // 1 giây, tua nhanh 4 lần
 })
