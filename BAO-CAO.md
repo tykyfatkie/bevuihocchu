@@ -48,7 +48,7 @@ Test đi hết 8 bước chạy với bộ hẹn giờ tua nhanh 4–10 lần, k
 
 ## Cần người duyệt
 
-- **Dòng kẻ ô li ở bước 1:** chân chữ nằm đúng dòng đậm, chữ hoa cao 5 li, thân chữ thường cao 2 li. Phần nhô lên hoặc thò xuống (b, d, g, h, l, t, y...) theo dáng font nên chưa đúng số li chuẩn tiểu học.
+- **Dòng kẻ ô li ở bước 1, 4 và 5:** chân chữ nằm đúng dòng đậm, chữ hoa cao 5 li, thân chữ thường cao 2 li. Phần nhô lên hoặc thò xuống (b, d, g, h, l, t, y...) theo dáng font nên chưa đúng số li chuẩn tiểu học.
 - **Giọng đọc:** nghe đúng âm và đúng vùng miền chưa, nhất là các âm đơn. Giọng này chỉ để thử, chưa có quyền thương mại.
 - **Giáo viên:** từ vựng, cách đọc K, P, Q, Y, thứ tự nét. Mở `npm run dev` rồi vào `#/duyet` để xem và nghe từng chữ.
 - **Hình nên xem lại:** Bê dùng đầu bò trưởng thành, Đàn là ghi-ta điện, Y tá mặc áo bác sĩ, Quà và Hộp quà dùng chung một hình.
