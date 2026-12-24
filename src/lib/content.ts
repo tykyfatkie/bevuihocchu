@@ -6,7 +6,8 @@ export interface Letter { id: string; lower: string; upper: string; sound: strin
 export interface Lesson { id: string; letters: string[]; train: Record<string, string[]> }
 export type FormId = 'inHoa' | 'inThuong' | 'vietTay'
 export interface Stroke { names: string[]; d: string }
-export interface Form { o: string; w: number; strokes: Stroke[] }
+/** `chan`: độ cao dòng kẻ dưới chân chữ; `li`: khoảng cách hai dòng kẻ ô li. */
+export interface Form { o: string; chan: number; li: number; w: number; strokes: Stroke[] }
 export type Forms = Record<FormId, Form>
 
 export const FORMS: { id: FormId; label: string; audio: string }[] = [
@@ -39,6 +40,27 @@ export function textOf(key: string): string {
   }
   const s = letterOf(dir).sound
   return dict(speech.letter, name).replaceAll('{s}', s).replaceAll('{S}', cap(s))
+}
+/** Lời đọc tách thành từng đoạn; đoạn là tên chữ cái thì kèm màu của chữ đó để tô trong khung lời thoại. */
+export function partsOf(key: string): { t: string; color?: string }[] {
+  const text = textOf(key), [dir, name] = key.split('/')
+  const ids = dir === 'bai' ? lessons.find((x) => x.id === name)!.letters : byId.has(dir) ? [dir] : []
+  if (!ids.length) return [{ t: text }]
+  if (name === 'am') return [{ t: text, color: inkOf(letterOf(dir).color) }]
+  const ink = new Map(ids.map((id) => [letterOf(id).sound, inkOf(letterOf(id).color)]))
+  // tên chữ luôn đứng sau "chữ", nên không tô nhầm chữ a trong "cách" hay "ba"
+  return text.split(new RegExp(`(?<=chữ )(${[...ink.keys()].join('|')})(?![\\p{L}])`, 'iu'))
+    .filter(Boolean).map((t) => ({ t, color: ink.get(t) }))
+}
+const rgb = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16))
+const lum = (c: number[]) => c.map((v) => (v /= 255) <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4)
+  .reduce((s, v, i) => s + v * [0.2126, 0.7152, 0.0722][i], 0)
+/** Màu chữ cái, làm đậm vừa đủ để đọc rõ trên giấy kem (vàng, xanh lơ gốc quá nhạt cho chữ nhỏ). */
+export function inkOf(color: string): string {
+  let c = rgb(color)
+  const paper = lum(rgb('#fbf6ec')) + 0.05
+  while (paper / (lum(c) + 0.05) < 3.5) c = c.map((v) => v * 0.97)
+  return `rgb(${c.map(Math.round).join(', ')})`
 }
 export function allAudioKeys(): string[] {
   return [

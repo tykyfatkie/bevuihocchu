@@ -1,6 +1,6 @@
 import { existsSync, readFileSync, statSync } from 'node:fs'
 import { expect, test } from 'vitest'
-import { allAudioKeys, FORMS, lessons, letters, stripTone, textOf, trainItems, words, type Forms } from '../src/lib/content.ts'
+import { allAudioKeys, FORMS, lessons, letters, partsOf, stripTone, textOf, trainItems, words, type Forms } from '../src/lib/content.ts'
 import { labelSpots, parsePoints, piecesOf } from '../src/lib/tracer.ts'
 import { parseSaved } from '../src/lib/progress.svelte.ts'
 
@@ -63,4 +63,25 @@ test('tiến độ hỏng không làm trang lỗi', () => {
 })
 test('có đủ hình mascot và tiếng động', () => {
   for (const f of ['audio/nhac-nen.mp3', ...['cham', 'sai', 'khen', 'tau'].map((x) => `audio/fx/${x}.mp3`), ...['vay-tay', 'dang-noi', 'lang-nghe', 'chi-tay', 'cam-but', 'tho-may', 'vui-mung', 'nghi-ngoi'].map((x) => `img/mascot/${x}.webp`)]) expect(existsSync(`public/${f}`), f).toBe(true)
+})
+
+test('tên chữ cái trong lời thoại được tô màu, lời đọc giữ nguyên', () => {
+  for (const k of allAudioKeys()) expect(partsOf(k).map((p) => p.t).join('')).toBe(textOf(k))
+  for (const l of letters) for (const [n, count] of [['am', 1], ['gioi-thieu', 2], ['in-hoa', 1], ['tim-chu', 1], ['ket-thuc', 1]] as const)
+    expect(partsOf(`${l.id}/${n}`).filter((p) => p.color).length, `${l.id}/${n}`).toBe(count)
+  for (const l of lessons) expect(partsOf(`bai/${l.id}`).filter((p) => p.color).length).toBe(l.letters.length)
+})
+
+test('dòng kẻ ô li nằm trong khung và đúng chân chữ', () => {
+  for (const l of letters) for (const f of FORMS) {
+    const { chan, li, o } = forms(l.id)[f.id]
+    expect(chan).toBeLessThanOrEqual(1000); expect(li).toBeGreaterThan(30)
+    // chữ không có phần dưới dòng kẻ thì điểm thấp nhất phải sát chân chữ
+    const ys = [...o.matchAll(/([MLQCHV])([^A-Z]*)/g)].flatMap(([, c, v]) => {
+      const n = (v.match(/-?\d+/g) ?? []).map(Number)
+      return c === 'H' ? [] : c === 'V' ? n : n.filter((_, i) => i % 2)
+    })
+    const low = Math.max(...ys)
+    if ('aăâeêiklmnoôơuưvx'.includes(l.lower)) expect(Math.abs(low - chan), `${l.lower} ${f.id}`).toBeLessThan(35)
+  }
 })

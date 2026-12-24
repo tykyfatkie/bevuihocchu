@@ -17,7 +17,7 @@
 <div class="h">
   {#each FORMS as f, i}
     <button class="the vao" class:sang={ui.nudge && !heard.includes(f.id)} class:on={heard.includes(f.id)} style="animation-delay:{i * .1}s" onclick={() => tap(f)}>
-      <div><Glyph form={forms[f.id]} color={letter.color} label="Chữ {letter.lower} {f.label.toLowerCase()}" /></div><span>{f.label}</span>
+      <div><Glyph ruled form={forms[f.id]} color={letter.color} label="Chữ {letter.lower} {f.label.toLowerCase()}" /></div><span>{f.label}</span>
     </button>
   {/each}
 </div>

@@ -146,7 +146,9 @@ def build(ch, form):
     w = float(np.percentile(dt[allp[:, 1], allp[:, 0]], 97))*2*1.12+10
     dm = np.ones_like(m); dm[allp[:, 1], allp[:, 0]] = 0
     cover = (m & (ndi.distance_transform_edt(dm) <= w/2)).sum()/m.sum()
-    return {'o': d, 'w': round(w), 'strokes': [{'names': n, 'd': 'M'+'L'.join(f'{round(x)} {round(y)}' for x, y in p)} for n, p in st]}, st, m, inside, cover
+    # Dong ke o li: chan chu nam tren dong 'chan'; chu hoa cao 5 li, than chu thuong cao 2 li
+    os2 = font(F[form])['OS/2']; li = os2.sCapHeight/5 if form == 'inHoa' else os2.sxHeight/2
+    return {'o': d, 'chan': round(t[5]), 'li': round(li*t[0], 1), 'w': round(w), 'strokes': [{'names': n, 'd': 'M'+'L'.join(f'{round(x)} {round(y)}' for x, y in p)} for n, p in st]}, st, m, inside, cover
 
 if __name__ == '__main__':
     L = json.load(open('src/data/letters.json', encoding='utf8'))['letters']; os.makedirs('src/data/strokes', exist_ok=True)
