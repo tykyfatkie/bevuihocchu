@@ -7,6 +7,7 @@
   import type { StepProps } from './props.ts'
   import FormTabs from '../../components/FormTabs.svelte'
   import Icon from '../../components/Icon.svelte'
+  import Ruling from '../../components/Ruling.svelte'
   let { letter, forms, done }: StepProps = $props()
   let form = $state<FormId>('inHoa'), shown = $state(0), now = $state(-1), tick = $state(0), seen = $state<string[]>([])
   const f = $derived(forms[form]), spots = $derived(labelSpots(f.strokes, f.w))
@@ -32,6 +33,7 @@
 <div class="w">
   <div class="the k">
     <svg viewBox="0 0 1000 1000" width="560" height="560" role="img" aria-label="Các nét của chữ {letter.lower}">
+      <Ruling form={f} pad={71} />
       <clipPath id="vien"><path d={f.o} clip-rule="nonzero" /></clipPath>
       <path d={f.o} fill="#ece4f5" stroke="#cbbfe0" stroke-width="12" paint-order="stroke" />
       {#each f.strokes as s, i (form + i)}
@@ -50,6 +52,7 @@
 </div>
 <style>
   .w { display: flex; gap: 40px; justify-content: center; align-items: center; height: 100%; }
+  .k > svg { overflow: visible; }
   .k { width: 640px; height: 640px; display: grid; place-items: center; }
   .net { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1 2; }
   .chay { animation: ve 1.4s ease-in-out; } @keyframes ve { from { stroke-dashoffset: 1 } }

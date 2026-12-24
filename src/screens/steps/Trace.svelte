@@ -7,6 +7,7 @@
   import type { StepProps } from './props.ts'
   import FormTabs from '../../components/FormTabs.svelte'
   import Icon from '../../components/Icon.svelte'
+  import Ruling from '../../components/Ruling.svelte'
   let { letter, forms, done }: StepProps = $props()
   let form = $state<FormId>('inHoa'), at = $state(0), prog = $state(0), seen = $state<string[]>([]), oops = $state(false)
   const f = $derived(forms[form]), all = $derived(at >= f.strokes.length)
@@ -44,6 +45,7 @@
   <div class="the k">
     <svg bind:this={svg} viewBox="0 0 1000 1000" width="680" height="680" role="application" aria-label="Tô chữ {letter.lower}" data-testid="to" data-net={at} data-tien={prog.toFixed(2)}
       onpointerdown={down} onpointermove={move} onpointerup={up} onpointercancel={up}>
+      <Ruling form={f} pad={19} />
       <clipPath id="vien-to"><path d={f.o} /></clipPath>
       <path d={f.o} fill="#ece4f5" stroke="#cbbfe0" stroke-width="12" paint-order="stroke" />
       {#each f.strokes as s, i (form + i)}
@@ -60,6 +62,7 @@
 </div>
 <style>
   .w { display: flex; gap: 44px; justify-content: center; align-items: center; height: 100%; }
+  .k > svg { overflow: visible; }
   .k { width: 706px; height: 700px; display: grid; place-items: center; }
   .k svg { touch-action: none; pointer-events: auto; cursor: crosshair; }
   .n { fill: none; stroke-linecap: round; stroke-linejoin: round; }

@@ -10,10 +10,10 @@ Nội dung để nhập liệu nằm ở ba thẻ riêng: Nội dung 29 chữ, L
 
 Tách phần đánh vần khỏi phần làm quen chữ cái, vì trường mầm non không được dạy trước chương trình lớp 1.
 
-| Phần | Dành cho | Bé làm gì | Mặc định |
-| --- | --- | --- | --- |
-| Khám phá chữ cái | Bé 4–6 tuổi, ở lớp hoặc ở nhà | Nhận mặt chữ, nghe âm, đọc theo, tô nét, chơi trò chơi | Bật |
-| Bé tập đánh vần | Bé sắp vào lớp 1, học cùng phụ huynh | Ghép âm, vần và thanh thành tiếng | Tắt, phụ huynh bật |
+| Phần             | Dành cho                             | Bé làm gì                                              | Mặc định           |
+| ---------------- | ------------------------------------ | ------------------------------------------------------ | ------------------ |
+| Khám phá chữ cái | Bé 4–6 tuổi, ở lớp hoặc ở nhà        | Nhận mặt chữ, nghe âm, đọc theo, tô nét, chơi trò chơi | Bật                |
+| Bé tập đánh vần  | Bé sắp vào lớp 1, học cùng phụ huynh | Ghép âm, vần và thanh thành tiếng                      | Tắt, phụ huynh bật |
 
 - Chương trình mầm non cho trẻ 5–6 tuổi có nội dung [tô, đồ nét chữ và sao chép chữ cái](https://caselaw.vn/van-ban-phap-luat/364454-van-ban-hop-nhat-so-01-vbhn-bgddt-ngay-13-04-2021-cua-bo-giao-duc-va-dao-tao-hop-nhat-thong-tu-ve-chuong-trinh-giao-duc-mam-non), nên phần đầu dùng được trong lớp.
 - Việc ghép vần và đánh vần [để lại cho lớp 1](https://plo.vn/tphcm-cam-day-truoc-chuong-trinh-lop-1-cho-tre-mam-non-post786862.html). Tháng 7/2026, Bộ GD&ĐT [đề xuất phạt 10–20 triệu đồng](https://daidoanket.vn/tien-tieu-hoc-hieu-dung-de-khong-tao-ap-luc-cho-tre.html) với cơ sở mầm non dạy trước chương trình; cần kiểm tra lại quy định này trước khi bán cho trường.
@@ -23,35 +23,35 @@ Tách phần đánh vần khỏi phần làm quen chữ cái, vì trường mầ
 
 Bé chọn một nhà chữ, đi hết 8 bước rồi quay lại chọn chữ khác. Hai bước 7 và 8 chưa có trong ảnh mẫu, được suy ra từ biểu tượng kính lúp và đoàn tàu trên thanh tiến độ.
 
-*Diagram: Mỗi chữ cái đi qua 8 bước rồi quay lại chọn chữ mới (Hành trình học một chữ cái · 8 bước)*
+_Diagram: Mỗi chữ cái đi qua 8 bước rồi quay lại chọn chữ mới (Hành trình học một chữ cái · 8 bước)_
 
-+ Trang bìa
-+ Chọn nhà chữ (highlighted)
-+ Bé tập đánh vần (dashed)
-+ Làm quen
-  + 1\. Ba dạng chữ · hoa, thường, viết tay
-  + 2\. Nghe và đọc theo · nghe âm, bé đọc to
-  + 3\. Từ và hình ảnh · chạm 4 thẻ hình
-+ Tập tô
-  + 4\. Cấu tạo nét chữ · xem thứ tự từng nét
-  + 5\. Tô chữ · đồ theo chấm
-+ Chơi
-  + 6\. Nhà máy chữ cái · lắp nét thành chữ
-  + 7\. Tìm chữ · soi kính lúp tìm chữ
-  + 8\. Đoàn tàu chữ cái · xếp hình lên đúng toa
-+ Nhà chữ sáng đèn
-+ Trang bìa → Chọn nhà chữ
-+ Chọn nhà chữ ⇢ Bé tập đánh vần: phụ huynh bật
-+ Chọn nhà chữ → 1. Ba dạng chữ
-+ 1\. Ba dạng chữ → 2. Nghe và đọc theo
-+ 2\. Nghe và đọc theo → 3. Từ và hình ảnh
-+ 3\. Từ và hình ảnh → 4. Cấu tạo nét chữ
-+ 4\. Cấu tạo nét chữ → 5. Tô chữ
-+ 5\. Tô chữ → 6. Nhà máy chữ cái
-+ 6\. Nhà máy chữ cái → 7. Tìm chữ
-+ 7\. Tìm chữ → 8. Đoàn tàu chữ cái
-+ 8\. Đoàn tàu chữ cái → Nhà chữ sáng đèn
-+ Nhà chữ sáng đèn → Chọn nhà chữ
+- Trang bìa
+- Chọn nhà chữ (highlighted)
+- Bé tập đánh vần (dashed)
+- Làm quen
+  - 1\. Ba dạng chữ · hoa, thường, viết tay
+  - 2\. Nghe và đọc theo · nghe âm, bé đọc to
+  - 3\. Từ và hình ảnh · chạm 4 thẻ hình
+- Tập tô
+  - 4\. Cấu tạo nét chữ · xem thứ tự từng nét
+  - 5\. Tô chữ · đồ theo chấm
+- Chơi
+  - 6\. Nhà máy chữ cái · lắp nét thành chữ
+  - 7\. Tìm chữ · soi kính lúp tìm chữ
+  - 8\. Đoàn tàu chữ cái · xếp hình lên đúng toa
+- Nhà chữ sáng đèn
+- Trang bìa → Chọn nhà chữ
+- Chọn nhà chữ ⇢ Bé tập đánh vần: phụ huynh bật
+- Chọn nhà chữ → 1. Ba dạng chữ
+- 1\. Ba dạng chữ → 2. Nghe và đọc theo
+- 2\. Nghe và đọc theo → 3. Từ và hình ảnh
+- 3\. Từ và hình ảnh → 4. Cấu tạo nét chữ
+- 4\. Cấu tạo nét chữ → 5. Tô chữ
+- 5\. Tô chữ → 6. Nhà máy chữ cái
+- 6\. Nhà máy chữ cái → 7. Tìm chữ
+- 7\. Tìm chữ → 8. Đoàn tàu chữ cái
+- 8\. Đoàn tàu chữ cái → Nhà chữ sáng đèn
+- Nhà chữ sáng đèn → Chọn nhà chữ
 
 Mỗi bước xong được một ngôi sao trên thanh tiến độ. Bé bỏ qua được mọi bước, và lần sau mở lại đúng bước đang dở.
 
@@ -61,18 +61,18 @@ Mỗi bước xong được một ngôi sao trên thanh tiến độ. Bé bỏ q
 
 Mỗi màn hình có một việc duy nhất và mascot luôn đọc to việc đó, vì bé chưa biết đọc. Ví dụ dưới đây dùng chữ M.
 
-| Màn hình | Bé làm gì | Giọng đọc | Xong khi |
-| --- | --- | --- | --- |
-| Trang bìa | Chạm nút Bắt đầu; cú chạm này cũng mở khóa âm thanh của trình duyệt | “Xin chào! Hôm nay chúng mình cùng khám phá chữ lờ và chữ mờ nhé!” | Bé chạm nút |
-| Chọn nhà chữ | Chạm một ngôi nhà | “Con muốn vào nhà chữ nào?” | Bé chạm nhà |
-| 1. Ba dạng chữ | Chạm từng thẻ in hoa, in thường, viết tay | “Đây là chữ mờ. Chữ mờ có ba cách viết đấy!” | Nghe đủ 3 thẻ |
-| 2. Nghe và đọc theo | Nghe âm, đọc to trong 3 giây chờ, nghe lại | “Mờ”, rồi “Con đọc nào!” | Qua 2 lượt nghe và đọc |
-| 3. Từ và hình ảnh | Chạm 4 thẻ; chữ hiện đủ khi chạm | “Máy bay” | Mở đủ 4 thẻ |
-| 4. Cấu tạo nét chữ | Xem từng nét chạy, chạm nét để xem lại | “Nét thẳng đứng, nét xiên trái…” | Chạy hết các nét |
-| 5. Tô chữ | Đặt ngón vào chấm xanh, đồ theo chấm | “Con đặt ngón tay vào chấm xanh và đồ theo nét đứt nhé!” | Tô xong 1 dạng chữ; 2 dạng còn lại tùy bé |
-| 6. Nhà máy chữ cái | Kéo hoặc chạm nét trên băng chuyền để lắp chữ | “Đúng rồi!” | Lắp xong 3 dạng chữ |
-| 7. Tìm chữ | Di kính lúp trong tranh, chạm chữ M đang trốn | “Con tìm giúp bạn 5 chữ mờ nhé!” | Tìm đủ 5 chữ |
-| 8. Đoàn tàu chữ cái | Xếp 6 hình vào toa L hoặc toa M | “Bạn này lên toa nào nhỉ?” | Tàu chạy khi đủ 6 hình |
+| Màn hình            | Bé làm gì                                                           | Giọng đọc                                                          | Xong khi                                  |
+| ------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------ | ----------------------------------------- |
+| Trang bìa           | Chạm nút Bắt đầu; cú chạm này cũng mở khóa âm thanh của trình duyệt | “Xin chào! Hôm nay chúng mình cùng khám phá chữ lờ và chữ mờ nhé!” | Bé chạm nút                               |
+| Chọn nhà chữ        | Chạm một ngôi nhà                                                   | “Con muốn vào nhà chữ nào?”                                        | Bé chạm nhà                               |
+| 1. Ba dạng chữ      | Chạm từng thẻ in hoa, in thường, viết tay                           | “Đây là chữ mờ. Chữ mờ có ba cách viết đấy!”                       | Nghe đủ 3 thẻ                             |
+| 2. Nghe và đọc theo | Nghe âm, đọc to trong 3 giây chờ, nghe lại                          | “Mờ”, rồi “Con đọc nào!”                                           | Qua 2 lượt nghe và đọc                    |
+| 3. Từ và hình ảnh   | Chạm 4 thẻ; chữ hiện đủ khi chạm                                    | “Máy bay”                                                          | Mở đủ 4 thẻ                               |
+| 4. Cấu tạo nét chữ  | Xem từng nét chạy, chạm nét để xem lại                              | “Nét thẳng đứng, nét xiên trái…”                                   | Chạy hết các nét                          |
+| 5. Tô chữ           | Đặt ngón vào chấm xanh, đồ theo chấm                                | “Con đặt ngón tay vào chấm xanh và đồ theo nét đứt nhé!”           | Tô xong 1 dạng chữ; 2 dạng còn lại tùy bé |
+| 6. Nhà máy chữ cái  | Kéo hoặc chạm nét trên băng chuyền để lắp chữ                       | “Đúng rồi!”                                                        | Lắp xong 3 dạng chữ                       |
+| 7. Tìm chữ          | Di kính lúp trong tranh, chạm chữ M đang trốn                       | “Con tìm giúp bạn 5 chữ mờ nhé!”                                   | Tìm đủ 5 chữ                              |
+| 8. Đoàn tàu chữ cái | Xếp 6 hình vào toa L hoặc toa M                                     | “Bạn này lên toa nào nhỉ?”                                         | Tàu chạy khi đủ 6 hình                    |
 
 Các màn hình dùng chung những quy tắc này:
 
@@ -85,7 +85,7 @@ Các màn hình dùng chung những quy tắc này:
 
 Mười ảnh mẫu xếp theo đúng thứ tự hành trình.
 
-*Image: Mười màn hình mẫu từ trang bìa đến bước 6*
+_Image: Mười màn hình mẫu từ trang bìa đến bước 6_
 
 ### Điểm nên sửa so với ảnh mẫu
 
@@ -102,17 +102,17 @@ Phong cách là tranh cắt giấy dán: nền trời và đồi cỏ, thẻ gi�
 
 Mã màu lấy từ ảnh mẫu.
 
-| Màu | Mã | Dùng cho |
-| --- | --- | --- |
-| Xanh trời | #71C2ED | Nền trên |
-| Xanh cỏ | #7FCB55 | Đồi, cỏ |
-| Kem | #FAEED4 | Bảng tiêu đề, nút phụ |
-| Giấy | #FBF6EC | Thẻ chữ, bong bóng |
-| Tím đậm | #3A2A55 | Chữ, nút Tiếp tục |
-| Cam | #FF9F1C | Chữ M, nút chính của chữ M |
-| Xanh lá | #43B05C | Chữ L |
-| Hồng | #E56177 | Nút Bắt đầu, nhấn mạnh |
-| Tím nhạt | #8E73C7 | Nút Xem mẫu |
+| Màu       | Mã      | Dùng cho                   |
+| --------- | ------- | -------------------------- |
+| Xanh trời | #71C2ED | Nền trên                   |
+| Xanh cỏ   | #7FCB55 | Đồi, cỏ                    |
+| Kem       | #FAEED4 | Bảng tiêu đề, nút phụ      |
+| Giấy      | #FBF6EC | Thẻ chữ, bong bóng         |
+| Tím đậm   | #3A2A55 | Chữ, nút Tiếp tục          |
+| Cam       | #FF9F1C | Chữ M, nút chính của chữ M |
+| Xanh lá   | #43B05C | Chữ L                      |
+| Hồng      | #E56177 | Nút Bắt đầu, nhấn mạnh     |
+| Tím nhạt  | #8E73C7 | Nút Xem mẫu                |
 
 Bốn màu nét chữ, theo thứ tự viết: đỏ #E85A71, xanh dương #4E97C2, xanh lá #3FA266, tím #8E72C9.
 
@@ -120,13 +120,13 @@ Bốn màu nét chữ, theo thứ tự viết: đỏ #E85A71, xanh dương #4E97
 
 Dùng ba font miễn phí theo giấy phép OFL; cả ba đã được kiểm tra đủ dấu tiếng Việt. Mali giống kiểu chữ trong ảnh mẫu nhất.
 
-| Font | Dùng cho | Dung lượng tải |
-| --- | --- | --- |
-| [Mali 600](https://fonts.google.com/specimen/Mali) | Tiêu đề, bong bóng, nút | 24 KB |
-| [Andika 700](https://fonts.google.com/specimen/Andika) | Chữ mẫu in hoa, in thường, thẻ từ | 28 KB |
-| [Playwrite VN](https://fonts.google.com/specimen/Playwrite+VN) | Chữ mẫu viết tay | 71 KB |
+| Font                                                           | Dùng cho                          | Dung lượng tải |
+| -------------------------------------------------------------- | --------------------------------- | -------------- |
+| [Mali 600](https://fonts.google.com/specimen/Mali)             | Tiêu đề, bong bóng, nút           | 24 KB          |
+| [Andika 700](https://fonts.google.com/specimen/Andika)         | Chữ mẫu in hoa, in thường, thẻ từ | 28 KB          |
+| [Playwrite VN](https://fonts.google.com/specimen/Playwrite+VN) | Chữ mẫu viết tay                  | 71 KB          |
 
-*Image: So sánh chữ cái tiếng Việt trong các font Mali, Andika, Playwrite VN và Baloo 2*
+_Image: So sánh chữ cái tiếng Việt trong các font Mali, Andika, Playwrite VN và Baloo 2_
 
 - Playwrite VN dựng theo [mẫu chữ viết tiểu học ban hành năm 2002](https://fontsource.org/fonts/playwrite-vn/about), nên bé không phải học lại dáng chữ khi vào lớp 1.
 - Baloo 2 và Nunito đẹp nhưng chữ a có hai tầng, khác chữ a bé viết. Không dùng hai font này cho chữ mẫu.
@@ -141,16 +141,16 @@ Dùng ba font miễn phí theo giấy phép OFL; cả ba đã được kiểm tr
 
 Mascot là thỏ Bông: thỏ trắng, yếm xanh, khăn vàng, ba lô hình bút chì. Nếu bạn không sở hữu hình thỏ thám tử trong ảnh mẫu, hãy dùng nhân vật riêng này để tránh vướng bản quyền.
 
-| Tư thế | Khi nào |
-| --- | --- |
-| Vẫy tay | Trang bìa, chọn nhà chữ |
-| Đang nói | Đọc lời dẫn |
-| Đưa tay lên tai | Chờ bé đọc |
-| Chỉ tay sang phải | Gợi ý chỗ cần chạm |
-| Cầm bút chì | Bước 4 và 5 |
-| Đội mũ thợ | Bước 6 |
-| Nhảy lên vui mừng | Hoàn thành |
-| Nghĩ ngợi | Bé làm chưa đúng |
+| Tư thế            | Khi nào                 |
+| ----------------- | ----------------------- |
+| Vẫy tay           | Trang bìa, chọn nhà chữ |
+| Đang nói          | Đọc lời dẫn             |
+| Đưa tay lên tai   | Chờ bé đọc              |
+| Chỉ tay sang phải | Gợi ý chỗ cần chạm      |
+| Cầm bút chì       | Bước 4 và 5             |
+| Đội mũ thợ        | Bước 6                  |
+| Nhảy lên vui mừng | Hoàn thành              |
+| Nghĩ ngợi         | Bé làm chưa đúng        |
 
 Mỗi tư thế là một ảnh WebP. Nhịp thở, lắc lư và nhảy làm bằng CSS, nên mascot sống động mà không cần tải thêm thư viện.
 
@@ -158,45 +158,45 @@ Mỗi tư thế là một ảnh WebP. Nhịp thở, lắc lư và nhảy làm b�
 
 Dùng TypeScript, Svelte 5 và Vite, xuất ra trang tĩnh. Lựa chọn này tải nhẹ nhất trong các phương án dưới đây mà vẫn đủ cho mọi hiệu ứng trong ảnh mẫu.
 
-| Phương án | Tải ban đầu | Nhận xét |
-| --- | --- | --- |
-| [Svelte 5](https://svelte.dev) | 20 KB | Chọn. Có sẵn chuyển động, chữ và nút vẫn là HTML/SVG sắc nét |
-| React 19 | 59 KB | Dùng được nếu nhóm đã quen React |
-| Phaser 4 | 343 KB | Hợp game nhiều vật thể di chuyển; thừa với bài học dạng thẻ |
-| Rive cho mascot | 888 KB | Đẹp nhưng nặng; [bản miễn phí](https://rive.app/pricing) hiện màn hình chào của Rive |
+| Phương án                      | Tải ban đầu | Nhận xét                                                                             |
+| ------------------------------ | ----------- | ------------------------------------------------------------------------------------ |
+| [Svelte 5](https://svelte.dev) | 20 KB       | Chọn. Có sẵn chuyển động, chữ và nút vẫn là HTML/SVG sắc nét                         |
+| React 19                       | 59 KB       | Dùng được nếu nhóm đã quen React                                                     |
+| Phaser 4                       | 343 KB      | Hợp game nhiều vật thể di chuyển; thừa với bài học dạng thẻ                          |
+| Rive cho mascot                | 888 KB      | Đẹp nhưng nặng; [bản miễn phí](https://rive.app/pricing) hiện màn hình chào của Rive |
 
 Dung lượng đo ngày 24/12/2026: ứng dụng tối thiểu, đóng gói bằng esbuild, nén Brotli.
 
-*Diagram: Nội dung chuẩn bị sẵn nên trang chạy không cần máy chủ (Kiến trúc trang web · nội dung, đóng gói, trình duyệt)*
+_Diagram: Nội dung chuẩn bị sẵn nên trang chạy không cần máy chủ (Kiến trúc trang web · nội dung, đóng gói, trình duyệt)_
 
-+ Chuẩn bị một lần
-  + letters.json · 29 chữ, từ vựng, thứ tự nét
-  + Nét chữ SVG · đường tâm nét của · 87 dạng chữ
-  + Hình WebP · mascot, nền, 107 hình từ vựng
-  + Âm thanh MP3 · giọng đọc, nhạc, tiếng động
-+ Vite đóng gói, chia tệp theo từng bài
-+ CDN phát tệp tĩnh, không có backend
-+ Trên máy của bé
-  + Service worker lưu bài đã mở để học khi mất mạng
-  + Màn hình Svelte (highlighted) · 8 bước học, chuyển động CSS
-  + Bộ tô chữ · so ngón tay với · đường tâm nét
-  + Bộ âm thanh · Howler, hạ nhạc khi có giọng đọc
-  + Tiến độ · localStorage, chỉ · nằm trên máy này
-+ Chuẩn bị một lần → Vite đóng gói, chia tệp theo từng bài
-+ Vite đóng gói, chia tệp theo từng bài → CDN phát tệp tĩnh, không có backend
-+ CDN phát tệp tĩnh, không có backend → Trên máy của bé
+- Chuẩn bị một lần
+  - letters.json · 29 chữ, từ vựng, thứ tự nét
+  - Nét chữ SVG · đường tâm nét của · 87 dạng chữ
+  - Hình WebP · mascot, nền, 107 hình từ vựng
+  - Âm thanh MP3 · giọng đọc, nhạc, tiếng động
+- Vite đóng gói, chia tệp theo từng bài
+- CDN phát tệp tĩnh, không có backend
+- Trên máy của bé
+  - Service worker lưu bài đã mở để học khi mất mạng
+  - Màn hình Svelte (highlighted) · 8 bước học, chuyển động CSS
+  - Bộ tô chữ · so ngón tay với · đường tâm nét
+  - Bộ âm thanh · Howler, hạ nhạc khi có giọng đọc
+  - Tiến độ · localStorage, chỉ · nằm trên máy này
+- Chuẩn bị một lần → Vite đóng gói, chia tệp theo từng bài
+- Vite đóng gói, chia tệp theo từng bài → CDN phát tệp tĩnh, không có backend
+- CDN phát tệp tĩnh, không có backend → Trên máy của bé
 
 Mọi nội dung nằm trong tệp tĩnh, nên thêm chữ mới chỉ cần thêm dữ liệu, hình và âm thanh, không sửa mã.
 
 ### Giới hạn dung lượng và tốc độ
 
-| Hạng mục | Mức tối đa |
-| --- | --- |
-| Lần mở đầu tiên, chưa kể nhạc | 400 KB |
-| JavaScript lần đầu | 60 KB |
-| Một chữ cái, gồm hình và giọng đọc | 1,5 MB |
-| Nhạc nền, tải sau cùng | 1 MB |
-| Hiện trang bìa trên mạng 4G | 2,5 giây |
+| Hạng mục                           | Mức tối đa |
+| ---------------------------------- | ---------- |
+| Lần mở đầu tiên, chưa kể nhạc      | 400 KB     |
+| JavaScript lần đầu                 | 60 KB      |
+| Một chữ cái, gồm hình và giọng đọc | 1,5 MB     |
+| Nhạc nền, tải sau cùng             | 1 MB       |
+| Hiện trang bìa trên mạng 4G        | 2,5 giây   |
 
 - Tải trước bước kế tiếp trong khi bé đang chơi bước hiện tại.
 - Chỉ chuyển động bằng `transform` và `opacity`. Đồi, mây và cây là SVG tĩnh.
@@ -254,7 +254,10 @@ export function makeTracer(points: Pt[], tol = 45, look = 3) {
     Math.hypot(p.x - x, p.y - y) <= r;
   const step = (x: number, y: number) => {
     for (let k = Math.min(i + look, points.length - 1); k > i; k--)
-      if (near(points[k], x, y, tol)) { i = k; return; }
+      if (near(points[k], x, y, tol)) {
+        i = k;
+        return;
+      }
   };
   return {
     // bé nhấc tay rồi đặt lại gần chỗ dừng thì tô tiếp được
@@ -283,15 +286,15 @@ Thuật toán đã chạy thử với các tình huống vốt nhanh, tô ngư�
 
 Toàn bộ lời đọc được tạo sẵn thành tệp MP3, không dùng giọng đọc có sẵn của trình duyệt, vì mỗi máy có giọng khác nhau và nhiều máy không có tiếng Việt.
 
-| Nhóm lời đọc | Số tệp |
-| --- | --- |
-| Câu riêng của từng chữ (29 chữ × 9 câu) | 261 |
-| Từ vựng | 107 |
-| Lời chào của 14 bài | 14 |
-| Tên nét chữ | 18 |
-| Lời dẫn và lời khen chung | 18 |
-| Phần đánh vần | 19 |
-| **Tổng** | **437** |
+| Nhóm lời đọc                            | Số tệp  |
+| --------------------------------------- | ------- |
+| Câu riêng của từng chữ (29 chữ × 9 câu) | 261     |
+| Từ vựng                                 | 107     |
+| Lời chào của 14 bài                     | 14      |
+| Tên nét chữ                             | 18      |
+| Lời dẫn và lời khen chung               | 18      |
+| Phần đánh vần                           | 19      |
+| **Tổng**                                | **437** |
 
 - **Bản thử:** tạo bằng [Vbee AIVoice](https://vbee.vn/) hoặc [FPT.AI](https://fpt.ai/tts), tốc độ chậm hơn bình thường một chút. Kiểm tra quyền dùng thương mại của gói đã mua.
 - **Bản chính:** thu một cô giáo mầm non đọc cả 437 câu. Không trộn giọng người với giọng máy. Giữ nguyên tên tệp thì thay giọng không phải sửa mã.
@@ -304,17 +307,17 @@ Nhạc nền là nhạc không lời, ukulele hoặc đàn marimba, 70–90 nh�
 
 Gần như toàn bộ hình từ vựng tải được miễn phí: 98 trong 107 từ có hình trong bộ Fluent Emoji của Microsoft. Trong đó 92 hình dùng ngay, 6 hình chưa đúng nghĩa, nên cần tạo thêm 15 hình bằng AI.
 
-| Tài nguyên | Dùng cho | Giấy phép |
-| --- | --- | --- |
-| [Fluent Emoji 3D](https://github.com/microsoft/fluentui-emoji) | Hình từ vựng, trung bình 5 KB mỗi hình sau khi nén WebP | MIT |
-| [Kenney](https://kenney.nl/support) | Nút, khung, tiếng chạm, tiếng khen | CC0, không cần ghi nguồn |
-| [Pixabay](https://pixabay.com/service/license-summary/) | Nhạc nền, tranh phụ; tìm “kids ukulele”, “playful marimba” | Miễn phí, không bán lại nguyên bản |
-| [Lucide](https://lucide.dev) | Biểu tượng nhà, loa, mũi tên, con mắt | ISC |
-| [canvas-confetti](https://www.npmjs.com/package/canvas-confetti) | Pháo giấy khi hoàn thành, 4 KB | ISC |
-| [Howler](https://howlerjs.com) | Phát giọng đọc và nhạc, 9 KB | MIT |
-| [vite-plugin-pwa](https://vite-pwa-org.netlify.app) | Học khi mất mạng | MIT |
-| [Fontsource](https://fontsource.org) | Mali, Andika, Playwrite VN | OFL |
-| [LottieFiles](https://lottiefiles.com/page/license) | Hiệu ứng phụ, chỉ lấy khi thật cần vì trình phát nặng thêm khoảng 400 KB | Dùng thương mại được |
+| Tài nguyên                                                       | Dùng cho                                                                 | Giấy phép                          |
+| ---------------------------------------------------------------- | ------------------------------------------------------------------------ | ---------------------------------- |
+| [Fluent Emoji 3D](https://github.com/microsoft/fluentui-emoji)   | Hình từ vựng, trung bình 5 KB mỗi hình sau khi nén WebP                  | MIT                                |
+| [Kenney](https://kenney.nl/support)                              | Nút, khung, tiếng chạm, tiếng khen                                       | CC0, không cần ghi nguồn           |
+| [Pixabay](https://pixabay.com/service/license-summary/)          | Nhạc nền, tranh phụ; tìm “kids ukulele”, “playful marimba”               | Miễn phí, không bán lại nguyên bản |
+| [Lucide](https://lucide.dev)                                     | Biểu tượng nhà, loa, mũi tên, con mắt                                    | ISC                                |
+| [canvas-confetti](https://www.npmjs.com/package/canvas-confetti) | Pháo giấy khi hoàn thành, 4 KB                                           | ISC                                |
+| [Howler](https://howlerjs.com)                                   | Phát giọng đọc và nhạc, 9 KB                                             | MIT                                |
+| [vite-plugin-pwa](https://vite-pwa-org.netlify.app)              | Học khi mất mạng                                                         | MIT                                |
+| [Fontsource](https://fontsource.org)                             | Mali, Andika, Playwrite VN                                               | OFL                                |
+| [LottieFiles](https://lottiefiles.com/page/license)              | Hiệu ứng phụ, chỉ lấy khi thật cần vì trình phát nặng thêm khoảng 400 KB | Dùng thương mại được               |
 
 Tạo dự án và cài thư viện:
 
@@ -332,7 +335,7 @@ Kéo thả viết trực tiếp bằng Pointer Events, không cần thư viện.
 
 Dưới đây là 98 hình khớp với bảng từ vựng. Sáu hình nên vẽ lại là Nón, Cỏ, Quýt, Én, Tủ và Mứt.
 
-*Image: 98 hình Fluent Emoji kèm từ tiếng Việt*
+_Image: 98 hình Fluent Emoji kèm từ tiếng Việt_
 
 ## Kế hoạch và nghiệm thu
 
@@ -383,37 +386,37 @@ Bảng dưới đây là bản nháp để nhập vào `letters.json`. Giáo vi�
 
 Mỗi chữ có 4 từ, tổng cộng 107 từ khác nhau. Từ có dấu \* chỉ chứa chữ đó chứ không bắt đầu bằng chữ đó, vì có ít từ dễ vẽ hơn. Danh sách tránh các âm ghép ch, gh, kh, ng, nh, ph, th, tr ở đầu từ, trừ những từ có dấu \*.
 
-| Chữ | Âm đọc | Từ và hình |
-| --- | --- | --- |
-| A a | a | Áo, Ao cá, Ảnh, Anh trai |
-| Ă ă | á | Ăng-ten, Ăn cơm, Rắn\*, Khăn\* |
-| Â â | ớ | Ấm trà, Âm nhạc, Cây\*, Cân\* |
-| B b | bờ | Bò, Bóng, Bánh, Bướm |
-| C c | cờ | Cá, Cua, Cam, Cờ |
-| D d | dờ | Dê, Dừa, Dứa, Dép |
-| Đ đ | đờ | Đèn, Đu đủ, Đàn, Đồng hồ |
-| E e | e | Em bé, Én, Xe\*, Kem\* |
-| Ê ê | ê | Ếch, Bê\*, Dế\*, Ghế\* |
-| G g | gờ | Gà, Gấu, Gối, Gương |
-| H h | hờ | Hoa, Hổ, Hộp quà, Hồ |
-| I i | i | Bi\*, Vịt\*, Tim\*, Chim\* |
-| K k | ca | Kéo, Kẹo, Kem, Kiến |
-| L l | lờ | Lá, Lê, Lược, Lều |
-| M m | mờ | Mèo, Mũ, Mẹ, Máy bay |
-| N n | nờ | Nơ, Nấm, Nến, Nón |
-| O o | o | Ong, Thỏ\*, Cỏ\*, Nho\* |
-| Ô ô | ô | Ô tô, Ốc sên, Ổ khóa, Ống hút |
-| Ơ ơ | ơ | Ớt, Bơ\*, Nơ\*, Cờ\* |
-| P p | pờ | Pin, Pi-a-nô, Cặp\*, Dép\* |
-| Q q | quờ | Quạt, Quần, Quà, Quýt |
-| R r | rờ | Rùa, Rắn, Răng, Rổ |
-| S s | sờ | Sao, Sữa, Sách, Sóc |
-| T t | tờ | Tôm, Táo, Tai, Tủ |
-| U u | u | Ủng, Mũ\*, Tủ\*, Đu đủ\* |
-| Ư ư | ư | Sư tử\*, Thư\*, Trứng\*, Mứt\* |
-| V v | vờ | Voi, Vịt, Ví, Váy |
-| X x | xờ | Xe đạp, Xoài, Xô, Xúc xích |
-| Y y | i dài | Y tá, Yếm, Chim yến\*, Yên ngựa |
+| Chữ | Âm đọc | Từ và hình                      |
+| --- | ------ | ------------------------------- |
+| A a | a      | Áo, Ao cá, Ảnh, Anh trai        |
+| Ă ă | á      | Ăng-ten, Ăn cơm, Rắn\*, Khăn\*  |
+| Â â | ớ      | Ấm trà, Âm nhạc, Cây\*, Cân\*   |
+| B b | bờ     | Bò, Bóng, Bánh, Bướm            |
+| C c | cờ     | Cá, Cua, Cam, Cờ                |
+| D d | dờ     | Dê, Dừa, Dứa, Dép               |
+| Đ đ | đờ     | Đèn, Đu đủ, Đàn, Đồng hồ        |
+| E e | e      | Em bé, Én, Xe\*, Kem\*          |
+| Ê ê | ê      | Ếch, Bê\*, Dế\*, Ghế\*          |
+| G g | gờ     | Gà, Gấu, Gối, Gương             |
+| H h | hờ     | Hoa, Hổ, Hộp quà, Hồ            |
+| I i | i      | Bi\*, Vịt\*, Tim\*, Chim\*      |
+| K k | ca     | Kéo, Kẹo, Kem, Kiến             |
+| L l | lờ     | Lá, Lê, Lược, Lều               |
+| M m | mờ     | Mèo, Mũ, Mẹ, Máy bay            |
+| N n | nờ     | Nơ, Nấm, Nến, Nón               |
+| O o | o      | Ong, Thỏ\*, Cỏ\*, Nho\*         |
+| Ô ô | ô      | Ô tô, Ốc sên, Ổ khóa, Ống hút   |
+| Ơ ơ | ơ      | Ớt, Bơ\*, Nơ\*, Cờ\*            |
+| P p | pờ     | Pin, Pi-a-nô, Cặp\*, Dép\*      |
+| Q q | quờ    | Quạt, Quần, Quà, Quýt           |
+| R r | rờ     | Rùa, Rắn, Răng, Rổ              |
+| S s | sờ     | Sao, Sữa, Sách, Sóc             |
+| T t | tờ     | Tôm, Táo, Tai, Tủ               |
+| U u | u      | Ủng, Mũ\*, Tủ\*, Đu đủ\*        |
+| Ư ư | ư      | Sư tử\*, Thư\*, Trứng\*, Mứt\*  |
+| V v | vờ     | Voi, Vịt, Ví, Váy               |
+| X x | xờ     | Xe đạp, Xoài, Xô, Xúc xích      |
+| Y y | i dài  | Y tá, Yếm, Chim yến\*, Yên ngựa |
 
 ## Cấu tạo nét
 
@@ -421,37 +424,37 @@ Dấu phẩy là nhấc tay sang nét mới, dấu cộng là viết liền khô
 
 Cột cuối là chiều cao chữ viết tay tính theo đơn vị; 1 đơn vị bằng 2 ô li ([nguồn](https://luatminhkhue.vn/mau-chu-viet-chuan-cua-bo-giao-duc-va-dao-tao.aspx)).
 
-| Chữ | In hoa | In thường | Viết tay | Cao |
-| --- | --- | --- | --- | --- |
-| A | xiên phải, xiên trái, thẳng ngang | cong kín, thẳng đứng | cong kín, móc ngược | 1 |
-| Ă | như A, nét cong nhỏ | như a, nét cong nhỏ | như a, nét cong nhỏ | 1 |
-| Â | như A, dấu mũ | như a, dấu mũ | như a, dấu mũ | 1 |
-| B | thẳng đứng, cong hở trái + cong hở trái | thẳng đứng, cong kín | khuyết xuôi + móc ngược + vòng xoắn | 2,5 |
-| C | cong hở phải | cong hở phải | cong hở phải | 1 |
-| D | thẳng đứng, cong hở trái | cong kín, thẳng đứng | cong kín, móc ngược | 2 |
-| Đ | như D, thẳng ngang | như d, thẳng ngang | như d, thẳng ngang | 2 |
-| E | thẳng đứng, thẳng ngang ×3 | thẳng ngang + cong hở phải | cong hở trái + cong hở phải | 1 |
-| Ê | như E, dấu mũ | như e, dấu mũ | như e, dấu mũ | 1 |
-| G | cong hở phải, thẳng ngang | cong kín, móc ngược | cong kín, khuyết ngược | 2,5 |
-| H | thẳng đứng, thẳng đứng, thẳng ngang | thẳng đứng, móc xuôi | khuyết xuôi, móc hai đầu | 2,5 |
-| I | thẳng đứng | thẳng đứng, chấm | hất + móc ngược, chấm | 1 |
-| K | thẳng đứng, xiên phải, xiên trái | thẳng đứng, xiên phải, xiên trái | khuyết xuôi, cong hở trái + vòng xoắn + móc ngược | 2,5 |
-| L | thẳng đứng, thẳng ngang | thẳng đứng | khuyết xuôi + móc ngược | 2,5 |
-| M | thẳng đứng, xiên trái, xiên phải, thẳng đứng | thẳng đứng, móc xuôi, móc xuôi | móc xuôi, móc xuôi, móc hai đầu | 1 |
-| N | thẳng đứng, xiên trái, thẳng đứng | thẳng đứng, móc xuôi | móc xuôi, móc hai đầu | 1 |
-| O | cong kín | cong kín | cong kín | 1 |
-| Ô | cong kín, dấu mũ | cong kín, dấu mũ | cong kín, dấu mũ | 1 |
-| Ơ | cong kín, nét râu | cong kín, nét râu | cong kín, nét râu | 1 |
-| P | thẳng đứng, cong hở trái | thẳng đứng, cong kín | hất, thẳng đứng, móc hai đầu | 2 |
-| Q | cong kín, xiên trái | cong kín, thẳng đứng | cong kín, thẳng đứng | 2 |
-| R | thẳng đứng, cong hở trái, xiên trái | thẳng đứng, hất | hất + vòng xoắn + móc ngược | 1,25 |
-| S | cong hở phải + cong hở trái | cong hở phải + cong hở trái | hất + vòng xoắn + cong hở trái | 1,25 |
-| T | thẳng ngang, thẳng đứng | thẳng đứng, thẳng ngang | hất + móc ngược, thẳng ngang | 1,5 |
-| U | móc ngược, thẳng đứng | móc ngược, thẳng đứng | hất + móc ngược + móc ngược | 1 |
-| Ư | như U, nét râu | như u, nét râu | như u, nét râu | 1 |
-| V | xiên trái, xiên phải | xiên trái, xiên phải | móc hai đầu + vòng xoắn | 1 |
-| X | xiên trái, xiên phải | xiên trái, xiên phải | cong hở trái, cong hở phải | 1 |
-| Y | xiên trái, xiên phải, thẳng đứng | xiên trái, xiên phải | hất + móc ngược + khuyết ngược | 2,5 |
+| Chữ | In hoa                                       | In thường                        | Viết tay                                          | Cao  |
+| --- | -------------------------------------------- | -------------------------------- | ------------------------------------------------- | ---- |
+| A   | xiên phải, xiên trái, thẳng ngang            | cong kín, thẳng đứng             | cong kín, móc ngược                               | 1    |
+| Ă   | như A, nét cong nhỏ                          | như a, nét cong nhỏ              | như a, nét cong nhỏ                               | 1    |
+| Â   | như A, dấu mũ                                | như a, dấu mũ                    | như a, dấu mũ                                     | 1    |
+| B   | thẳng đứng, cong hở trái + cong hở trái      | thẳng đứng, cong kín             | khuyết xuôi + móc ngược + vòng xoắn               | 2,5  |
+| C   | cong hở phải                                 | cong hở phải                     | cong hở phải                                      | 1    |
+| D   | thẳng đứng, cong hở trái                     | cong kín, thẳng đứng             | cong kín, móc ngược                               | 2    |
+| Đ   | như D, thẳng ngang                           | như d, thẳng ngang               | như d, thẳng ngang                                | 2    |
+| E   | thẳng đứng, thẳng ngang ×3                   | thẳng ngang + cong hở phải       | cong hở trái + cong hở phải                       | 1    |
+| Ê   | như E, dấu mũ                                | như e, dấu mũ                    | như e, dấu mũ                                     | 1    |
+| G   | cong hở phải, thẳng ngang                    | cong kín, móc ngược              | cong kín, khuyết ngược                            | 2,5  |
+| H   | thẳng đứng, thẳng đứng, thẳng ngang          | thẳng đứng, móc xuôi             | khuyết xuôi, móc hai đầu                          | 2,5  |
+| I   | thẳng đứng                                   | thẳng đứng, chấm                 | hất + móc ngược, chấm                             | 1    |
+| K   | thẳng đứng, xiên phải, xiên trái             | thẳng đứng, xiên phải, xiên trái | khuyết xuôi, cong hở trái + vòng xoắn + móc ngược | 2,5  |
+| L   | thẳng đứng, thẳng ngang                      | thẳng đứng                       | khuyết xuôi + móc ngược                           | 2,5  |
+| M   | thẳng đứng, xiên trái, xiên phải, thẳng đứng | thẳng đứng, móc xuôi, móc xuôi   | móc xuôi, móc xuôi, móc hai đầu                   | 1    |
+| N   | thẳng đứng, xiên trái, thẳng đứng            | thẳng đứng, móc xuôi             | móc xuôi, móc hai đầu                             | 1    |
+| O   | cong kín                                     | cong kín                         | cong kín                                          | 1    |
+| Ô   | cong kín, dấu mũ                             | cong kín, dấu mũ                 | cong kín, dấu mũ                                  | 1    |
+| Ơ   | cong kín, nét râu                            | cong kín, nét râu                | cong kín, nét râu                                 | 1    |
+| P   | thẳng đứng, cong hở trái                     | thẳng đứng, cong kín             | hất, thẳng đứng, móc hai đầu                      | 2    |
+| Q   | cong kín, xiên trái                          | cong kín, thẳng đứng             | cong kín, thẳng đứng                              | 2    |
+| R   | thẳng đứng, cong hở trái, xiên trái          | thẳng đứng, hất                  | hất + vòng xoắn + móc ngược                       | 1,25 |
+| S   | cong hở phải + cong hở trái                  | cong hở phải + cong hở trái      | hất + vòng xoắn + cong hở trái                    | 1,25 |
+| T   | thẳng ngang, thẳng đứng                      | thẳng đứng, thẳng ngang          | hất + móc ngược, thẳng ngang                      | 1,5  |
+| U   | móc ngược, thẳng đứng                        | móc ngược, thẳng đứng            | hất + móc ngược + móc ngược                       | 1    |
+| Ư   | như U, nét râu                               | như u, nét râu                   | như u, nét râu                                    | 1    |
+| V   | xiên trái, xiên phải                         | xiên trái, xiên phải             | móc hai đầu + vòng xoắn                           | 1    |
+| X   | xiên trái, xiên phải                         | xiên trái, xiên phải             | cong hở trái, cong hở phải                        | 1    |
+| Y   | xiên trái, xiên phải, thẳng đứng             | xiên trái, xiên phải             | hất + móc ngược + khuyết ngược                    | 2,5  |
 
 Chữ viết tay ở đây là chữ thường. Chữ viết hoa kiểu viết tay nhiều nét lượn khó, nên để dành cho lớp 1.
 
@@ -461,20 +464,20 @@ Trò chơi là đoàn tàu ba toa: toa âm đầu, toa vần, toa thanh. Bé ké
 
 Một tiếng chỉ mở khi bé đã học xong các chữ trong tiếng đó. Bản đầu có 12 tiếng, đều dùng lại hình ở bảng từ vựng.
 
-| Tiếng | Cách đánh vần |
-| --- | --- |
-| dê | dờ – ê – dê |
-| lê | lờ – ê – lê |
-| nơ | nờ – ơ – nơ |
-| cá | cờ – a – ca – sắc – cá |
-| lá | lờ – a – la – sắc – lá |
-| ví | vờ – i – vi – sắc – ví |
-| bò | bờ – o – bo – huyền – bò |
-| gà | gờ – a – ga – huyền – gà |
-| hổ | hờ – ô – hô – hỏi – hổ |
-| tủ | tờ – u – tu – hỏi – tủ |
-| mũ | mờ – u – mu – ngã – mũ |
-| mẹ | mờ – e – me – nặng – mẹ |
+| Tiếng | Cách đánh vần            |
+| ----- | ------------------------ |
+| dê    | dờ – ê – dê              |
+| lê    | lờ – ê – lê              |
+| nơ    | nờ – ơ – nơ              |
+| cá    | cờ – a – ca – sắc – cá   |
+| lá    | lờ – a – la – sắc – lá   |
+| ví    | vờ – i – vi – sắc – ví   |
+| bò    | bờ – o – bo – huyền – bò |
+| gà    | gờ – a – ga – huyền – gà |
+| hổ    | hờ – ô – hô – hỏi – hổ   |
+| tủ    | tờ – u – tu – hỏi – tủ   |
+| mũ    | mờ – u – mu – ngã – mũ   |
+| mẹ    | mờ – e – me – nặng – mẹ  |
 
 Sáu thanh được giới thiệu bằng một tiếng quen: ma, má, mà, mả, mã, mạ. Khi đọc, mascot đưa tay theo hướng của thanh: má đi lên, mà đi xuống.
 
@@ -488,17 +491,17 @@ Giọng nữ ấm, chậm, vui, nghỉ nửa giây giữa hai câu. Gọi bé l�
 
 Thay `mờ` bằng âm đọc của chữ đang học, lấy ở bảng âm đọc.
 
-| Tệp | Lời đọc |
-| --- | --- |
-| m/am.mp3 | Mờ |
-| m/gioi-thieu.mp3 | Đây là chữ mờ. Chữ mờ có ba cách viết đấy! |
-| m/in-hoa.mp3 | Chữ mờ in hoa |
-| m/in-thuong.mp3 | Chữ mờ in thường |
-| m/viet-tay.mp3 | Chữ mờ viết tay |
+| Tệp                 | Lời đọc                                           |
+| ------------------- | ------------------------------------------------- |
+| m/am.mp3            | Mờ                                                |
+| m/gioi-thieu.mp3    | Đây là chữ mờ. Chữ mờ có ba cách viết đấy!        |
+| m/in-hoa.mp3        | Chữ mờ in hoa                                     |
+| m/in-thuong.mp3     | Chữ mờ in thường                                  |
+| m/viet-tay.mp3      | Chữ mờ viết tay                                   |
 | m/lap-in-thuong.mp3 | Tuyệt vời! Bây giờ mình lắp chữ mờ in thường nhé! |
-| m/lap-viet-tay.mp3 | Giỏi quá! Còn chữ mờ viết tay nữa thôi! |
-| m/tim-chu.mp3 | Con tìm giúp bạn 5 chữ mờ nhé! |
-| m/ket-thuc.mp3 | Hoan hô! Con đã làm quen với chữ mờ rồi! |
+| m/lap-viet-tay.mp3  | Giỏi quá! Còn chữ mờ viết tay nữa thôi!           |
+| m/tim-chu.mp3       | Con tìm giúp bạn 5 chữ mờ nhé!                    |
+| m/ket-thuc.mp3      | Hoan hô! Con đã làm quen với chữ mờ rồi!          |
 
 Thư mục của chữ có dấu: `a`, `aw` (ă), `aa` (â), `d`, `dd` (đ), `e`, `ee` (ê), `o`, `oo` (ô), `ow` (ơ), `u`, `uw` (ư).
 
@@ -506,13 +509,13 @@ Thư mục của chữ có dấu: `a`, `aw` (ă), `aa` (â), `d`, `dd` (đ), `e`
 
 Đọc trơn từng từ, ví dụ `tu/meo.mp3` đọc “Mèo”. Sáu cặp từ trùng tên khi bỏ dấu nên phải thêm số, áp dụng cho cả tệp hình:
 
-| Tệp số 1 | Tệp số 2 |
-| --- | --- |
-| bo-1: bò | bo-2: bơ |
-| co-1: cờ | co-2: cỏ |
-| de-1: dê | de-2: dế |
+| Tệp số 1   | Tệp số 2   |
+| ---------- | ---------- |
+| bo-1: bò   | bo-2: bơ   |
+| co-1: cờ   | co-2: cỏ   |
+| de-1: dê   | de-2: dế   |
 | dua-1: dừa | dua-2: dứa |
-| ho-1: hổ | ho-2: hồ |
+| ho-1: hổ   | ho-2: hồ   |
 | keo-1: kéo | keo-2: kẹo |
 
 ## Lời chào của 14 bài: 14 tệp
@@ -521,36 +524,36 @@ Thư mục của chữ có dấu: `a`, `aw` (ă), `aa` (â), `d`, `dd` (đ), `e`
 
 ## Tên nét chữ: 18 tệp
 
-| Nhóm | Lời đọc |
-| --- | --- |
-| Nét thẳng | Nét thẳng đứng · Nét thẳng ngang · Nét xiên trái · Nét xiên phải |
-| Nét cong | Nét cong kín · Nét cong hở phải · Nét cong hở trái |
-| Nét móc | Nét móc xuôi · Nét móc ngược · Nét móc hai đầu |
-| Nét khuyết | Nét khuyết xuôi · Nét khuyết ngược |
-| Nét phụ | Nét hất · Nét vòng xoắn · Nét chấm · Nét râu · Dấu mũ · Nét cong nhỏ |
+| Nhóm       | Lời đọc                                                              |
+| ---------- | -------------------------------------------------------------------- |
+| Nét thẳng  | Nét thẳng đứng · Nét thẳng ngang · Nét xiên trái · Nét xiên phải     |
+| Nét cong   | Nét cong kín · Nét cong hở phải · Nét cong hở trái                   |
+| Nét móc    | Nét móc xuôi · Nét móc ngược · Nét móc hai đầu                       |
+| Nét khuyết | Nét khuyết xuôi · Nét khuyết ngược                                   |
+| Nét phụ    | Nét hất · Nét vòng xoắn · Nét chấm · Nét râu · Dấu mũ · Nét cong nhỏ |
 
 ## Lời dẫn và lời khen chung: 18 tệp
 
-| Tệp | Lời đọc |
-| --- | --- |
-| chung/chon-nha.mp3 | Con muốn vào nhà chữ nào? |
-| chung/nghe-doc.mp3 | Con hãy nghe và thử đọc cùng bạn nhé! |
-| chung/doc-nao.mp3 | Con đọc nào! |
-| chung/cham-hinh.mp3 | Con chạm vào từng hình để nghe tên nhé! |
-| chung/xem-net.mp3 | Con xem bạn viết từng nét nhé! |
-| chung/to-chu.mp3 | Con đặt ngón tay vào chấm xanh và đồ theo nét đứt nhé! |
-| chung/net-tiep.mp3 | Con nhấc tay lên, mình viết nét tiếp theo nhé! |
-| chung/lap-net.mp3 | Con chọn nét còn thiếu để lắp vào chữ nhé! |
-| chung/len-tau.mp3 | Mỗi bạn lên đúng toa của mình nhé! |
-| chung/toa-nao.mp3 | Bạn này lên toa nào nhỉ? |
-| chung/dung-roi.mp3 | Đúng rồi! |
-| chung/gioi-qua.mp3 | Giỏi quá! |
-| chung/tuyet-voi.mp3 | Tuyệt vời! |
-| chung/lam-tot.mp3 | Con làm tốt lắm! |
-| chung/thu-lai.mp3 | Gần đúng rồi, con thử lại nhé! |
-| chung/cho-sang.mp3 | Con chạm vào chỗ đang sáng nhé! |
-| chung/xoay-may.mp3 | Con xoay ngang máy nhé! |
-| chung/nghi-tay.mp3 | Con nghỉ mắt một chút rồi mình chơi tiếp nhé! |
+| Tệp                 | Lời đọc                                                |
+| ------------------- | ------------------------------------------------------ |
+| chung/chon-nha.mp3  | Con muốn vào nhà chữ nào?                              |
+| chung/nghe-doc.mp3  | Con hãy nghe và thử đọc cùng bạn nhé!                  |
+| chung/doc-nao.mp3   | Con đọc nào!                                           |
+| chung/cham-hinh.mp3 | Con chạm vào từng hình để nghe tên nhé!                |
+| chung/xem-net.mp3   | Con xem bạn viết từng nét nhé!                         |
+| chung/to-chu.mp3    | Con đặt ngón tay vào chấm xanh và đồ theo nét đứt nhé! |
+| chung/net-tiep.mp3  | Con nhấc tay lên, mình viết nét tiếp theo nhé!         |
+| chung/lap-net.mp3   | Con chọn nét còn thiếu để lắp vào chữ nhé!             |
+| chung/len-tau.mp3   | Mỗi bạn lên đúng toa của mình nhé!                     |
+| chung/toa-nao.mp3   | Bạn này lên toa nào nhỉ?                               |
+| chung/dung-roi.mp3  | Đúng rồi!                                              |
+| chung/gioi-qua.mp3  | Giỏi quá!                                              |
+| chung/tuyet-voi.mp3 | Tuyệt vời!                                             |
+| chung/lam-tot.mp3   | Con làm tốt lắm!                                       |
+| chung/thu-lai.mp3   | Gần đúng rồi, con thử lại nhé!                         |
+| chung/cho-sang.mp3  | Con chạm vào chỗ đang sáng nhé!                        |
+| chung/xoay-may.mp3  | Con xoay ngang máy nhé!                                |
+| chung/nghi-tay.mp3  | Con nghỉ mắt một chút rồi mình chơi tiếp nhé!          |
 
 ## Phần đánh vần: 19 tệp
 
@@ -570,7 +573,7 @@ Các prompt viết bằng tiếng Anh vì phần lớn công cụ tạo ảnh hi
 ## Mascot gốc: thỏ Bông
 
 ```text
-Original children's mascot character, a small chubby white baby rabbit named Bong, big head, short body, round rosy cheeks, large friendly dark eyes, tiny pink nose, one ear slightly folded. Wears sky-blue dungarees with one big yellow button, a sunny yellow scarf, and a backpack shaped like an orange pencil. Soft 3D clay toy look, smooth matte texture, warm soft studio light, gentle shadows, bright pastel colors. Full body, front view, standing, arms relaxed, happy open smile. Centered, plain solid green background, no text, no letters, no logo, no other characters.
+Original children's mascot character, a small chubby white baby rabbit named Bong, big head, short body, round rosy cheeks, large friendly dark eyes, tiny pink nose, one ear slightly folded. Wears sky-blue dungarees with one big yellow button, a sunny yellow scarf, and a backpack shaped like an orange pencil. Soft 3D clay toy look, smooth matte texture, warm soft studio light, gentle shadows, bright pastel colors. Full body, front view, standing, arms relaxed, happy open smile. Centered, transparent background, no text, no letters, no logo, no other characters.
 ```
 
 ## Tám tư thế
@@ -578,19 +581,19 @@ Original children's mascot character, a small chubby white baby rabbit named Bon
 Mở đầu bằng khối dưới đây, thay `[POSE]` bằng nội dung trong bảng.
 
 ```text
-Same rabbit character as the reference image: identical face, proportions, sky-blue dungarees, yellow scarf, orange pencil backpack, same soft 3D clay look and lighting. Pose: [POSE]. Full body, centered, plain solid green background, no text, no letters.
+Same rabbit character as the reference image: identical face, proportions, sky-blue dungarees, yellow scarf, orange pencil backpack, same soft 3D clay look and lighting. Pose: [POSE]. Full body, centered, transparent background, no text, no letters.
 ```
 
-| Tệp | \[POSE\] |
-| --- | --- |
-| vay-tay.webp | waving hello with the right paw, big smile |
-| dang-noi.webp | talking cheerfully, mouth open, left paw raised as if explaining |
+| Tệp            | \[POSE\]                                                                              |
+| -------------- | ------------------------------------------------------------------------------------- |
+| vay-tay.webp   | waving hello with the right paw, big smile                                            |
+| dang-noi.webp  | talking cheerfully, mouth open, left paw raised as if explaining                      |
 | lang-nghe.webp | leaning forward, one paw cupped behind a long ear, listening carefully, curious smile |
-| chi-tay.webp | pointing to the right side with the whole arm, looking at the viewer, encouraging |
-| cam-but.webp | holding a big orange pencil with both paws, ready to write, focused and happy |
-| tho-may.webp | wearing a small yellow safety helmet, holding a soft toy wrench, proud smile |
-| vui-mung.webp | jumping in the air with both paws up, eyes closed with joy, ears flying up |
-| nghi-ngoi.webp | gently thinking, paw on chin, head tilted, kind and encouraging, not sad |
+| chi-tay.webp   | pointing to the right side with the whole arm, looking at the viewer, encouraging     |
+| cam-but.webp   | holding a big orange pencil with both paws, ready to write, focused and happy         |
+| tho-may.webp   | wearing a small yellow safety helmet, holding a soft toy wrench, proud smile          |
+| vui-mung.webp  | jumping in the air with both paws up, eyes closed with joy, ears flying up            |
+| nghi-ngoi.webp | gently thinking, paw on chin, head tilted, kind and encouraging, not sad              |
 
 ## Nền
 
@@ -600,17 +603,17 @@ Thay `[SCENE]` bằng từng cảnh trong bảng.
 Children's storybook background in layered paper-cut style, 16:9. [SCENE]. Large calm empty area in the center for content. Torn-paper edges, soft shadows between paper layers, cheerful pastel colors. No characters, no text, no letters.
 ```
 
-| Nền | \[SCENE\] |
-| --- | --- |
+| Nền                         | \[SCENE\]                                                                                                                                                                                                  |
+| --------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Vườn, trang bìa và bước 1–5 | bright blue sky with white scalloped paper clouds, simple yellow sun, soft rainbow, three layers of rolling green hills, a few fruit trees at the far left and right, small paper flowers along the bottom |
-| Nhà máy, bước 6 | a cheerful toy factory interior, light blue brick wall, big purple and orange paper gears at the sides, red chimney pipe, sandy floor, empty space at the bottom for a conveyor belt |
-| Khu rừng tìm chữ, bước 7 | a lively forest clearing with bushes, mushrooms, a small pond, tree hollows and a wooden bridge, many cozy hiding spots around the edges |
-| Ga tàu, bước 8 | a small countryside train station, straight empty railway track across the lower third, green hills, flower boxes, wooden platform |
+| Nhà máy, bước 6             | a cheerful toy factory interior, light blue brick wall, big purple and orange paper gears at the sides, red chimney pipe, sandy floor, empty space at the bottom for a conveyor belt                       |
+| Khu rừng tìm chữ, bước 7    | a lively forest clearing with bushes, mushrooms, a small pond, tree hollows and a wooden bridge, many cozy hiding spots around the edges                                                                   |
+| Ga tàu, bước 8              | a small countryside train station, straight empty railway track across the lower third, green hills, flower boxes, wooden platform                                                                         |
 
 ## Đạo cụ
 
 ```text
-Cute paper-cut style [OBJECT] for a children's learning game, layered paper with soft shadow, rounded friendly shape, thick simple forms, front view, centered, plain solid green background, no text, no letters.
+Cute paper-cut style [OBJECT] for a children's learning game, layered paper with soft shadow, rounded friendly shape, thick simple forms, front view, centered, transparent background, no text, no letters.
 ```
 
 Thay `[OBJECT]` lần lượt bằng: `small house with a blank cream front wall and a triangular roof`, `toy steam train engine facing left`, `open toy train wagon with a blank sign`, `big magnifying glass with a purple handle`.
@@ -623,23 +626,23 @@ Chín từ đầu không có trong bộ Fluent Emoji. Sáu từ cuối có hình
 Single [OBJECT], cute simple 3D icon for a preschool flashcard, soft rounded shapes, smooth gradients, bright friendly colors, soft light from the top left, instantly recognizable, centered, fills 85 percent of the frame, transparent or plain white background, no text, no letters, no shadow on the ground.
 ```
 
-| Từ | \[OBJECT\] |
-| --- | --- |
-| Ao cá | small round pond with two orange fish and lily pads |
-| Khăn | folded soft blue bath towel |
-| Đu đủ | ripe papaya cut in half, orange flesh and black seeds, next to a whole papaya |
-| Gối | plump white pillow with blue stripes |
-| Hồ | wide blue lake with small green hills behind it |
-| Bi | three shiny glass marbles with colorful swirls |
-| Yếm | cute baby bib with a duck pattern, tie strings at the neck |
-| Chim yến | small dark swift bird with long curved wings, flying |
-| Yên ngựa | brown leather horse saddle, side view |
-| Nón | Vietnamese conical palm-leaf hat with a pink ribbon strap |
-| Cỏ | tuft of fresh green grass blades |
-| Quýt | peeled mandarin showing its segments, next to a whole mandarin with a leaf |
-| Én | barn swallow bird, dark blue back, white belly, forked tail, flying |
-| Tủ | wooden wardrobe with two doors, one slightly open showing clothes |
-| Mứt | glass jar full of red strawberry jam with a cloth lid |
+| Từ       | \[OBJECT\]                                                                    |
+| -------- | ----------------------------------------------------------------------------- |
+| Ao cá    | small round pond with two orange fish and lily pads                           |
+| Khăn     | folded soft blue bath towel                                                   |
+| Đu đủ    | ripe papaya cut in half, orange flesh and black seeds, next to a whole papaya |
+| Gối      | plump white pillow with blue stripes                                          |
+| Hồ       | wide blue lake with small green hills behind it                               |
+| Bi       | three shiny glass marbles with colorful swirls                                |
+| Yếm      | cute baby bib with a duck pattern, tie strings at the neck                    |
+| Chim yến | small dark swift bird with long curved wings, flying                          |
+| Yên ngựa | brown leather horse saddle, side view                                         |
+| Nón      | Vietnamese conical palm-leaf hat with a pink ribbon strap                     |
+| Cỏ       | tuft of fresh green grass blades                                              |
+| Quýt     | peeled mandarin showing its segments, next to a whole mandarin with a leaf    |
+| Én       | barn swallow bird, dark blue back, white belly, forked tail, flying           |
+| Tủ       | wooden wardrobe with two doors, one slightly open showing clothes             |
+| Mứt      | glass jar full of red strawberry jam with a cloth lid                         |
 
 ## Nhạc nền
 
