@@ -1,7 +1,7 @@
 <script lang="ts">
   import { untrack } from 'svelte'
-  import { go, ui } from '../lib/app.svelte.ts'
-  import { hushMusic, praise, preloadVoice, say, sfx } from '../lib/audio.svelte.ts'
+  import { go, rest, ui } from '../lib/app.svelte.ts'
+  import { hushMusic, praise, preloadVoice, sayAll, sfx } from '../lib/audio.svelte.ts'
   import { letterOf, letters, loadForms, wordImg } from '../lib/content.ts'
   import { addStar, starsOf, STEPS } from '../lib/progress.svelte.ts'
   import Icon from '../components/Icon.svelte'
@@ -49,7 +49,11 @@
   function next() {
     sfx('cham')
     if (step < STEPS) go(`chu/${id}/${step + 1}`)
-    else { finished = true; ui.pose = 'vui-mung'; say(`${id}/ket-thuc`); if (starsOf(id).every(Boolean) && starsOf(id).length) confetti() }
+    else { finished = true; ui.pose = 'vui-mung'; sayAll([`${id}/ket-thuc`, ...tired()], () => finished); if (starsOf(id).every(Boolean) && starsOf(id).length) confetti() }
+  }
+  function tired() {
+    if (Date.now() - rest.since < 20 * 60_000) return []
+    rest.since = Date.now(); return ['chung/nghi-tay']
   }
   const nextLetter = $derived(letters[letters.indexOf(letter) + 1])
 </script>

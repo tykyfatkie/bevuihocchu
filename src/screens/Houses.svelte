@@ -64,7 +64,7 @@
   .nha { position: relative; width: 300px; height: 300px; transition: transform .15s; }
   .nha:active { transform: scale(.95); }
   .lit { filter: drop-shadow(0 0 26px #ffe27a); }
-  .chu { position: absolute; inset: 138px 0 auto; text-align: center; font: 700 84px/1.15 Mau; }
+  .chu { position: absolute; inset: 146px 0 auto; text-align: center; font: 700 68px/1.42 Mau; }
   .sao { position: absolute; inset: 242px 0 auto; display: flex; justify-content: center; align-items: center; gap: 8px; font-size: 28px; line-height: 1; }
   .mui { position: absolute; top: 872px; border-radius: 50%; padding: 0; }
   .mui:disabled { opacity: .3; } .t { left: 690px; } .p { left: 1440px; }

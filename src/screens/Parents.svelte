@@ -26,7 +26,7 @@
     <section>
       <h2>Về trang này</h2>
       <p>Không có tài khoản, quảng cáo hay thu âm. Trang không gửi dữ liệu của bé đi đâu.</p>
-      <p>Giọng đọc và hình thỏ Bông là bản tạm. Từ vựng và thứ tự nét đang chờ giáo viên duyệt.</p>
+      <p>Giọng đọc là giọng máy tạm. Từ vựng và thứ tự nét đang chờ giáo viên duyệt.</p>
       <h2>Nguồn</h2>
       <p>Hình từ vựng: Fluent Emoji của Microsoft (MIT). Font: Mali, Andika và Playwrite VN (OFL), đã rút gọn; chữ I và ê có chỉnh dáng. Thư viện: Svelte, Howler, canvas-confetti, Lucide.</p>
       <p><a href="{base}licenses/index.txt" target="_blank" rel="noopener">Xem các giấy phép</a></p>

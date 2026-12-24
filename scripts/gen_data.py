@@ -59,7 +59,7 @@ for i, les in enumerate(LESSONS):
         h = (i*0.137 + k*(1/3 if len(ids) == 3 else .42)) % 1
         L = .56
         while True:
-            r, g, b = colorsys.hls_to_rgb(h, L, .78)
+            r, g, b = colorsys.hls_to_rgb(h, L, .5 if .18 < h < .47 else .78)
             c = '#%02X%02X%02X' % tuple(round(v*255) for v in (r, g, b))
             if contrast(c, '#3A2A55') >= 4.5: break
             L += .01

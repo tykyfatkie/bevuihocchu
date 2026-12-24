@@ -47,7 +47,7 @@
   @media (min-aspect-ratio: 17/10) { .ray { display: none; } }
   .leaving { transform: translateX(-2400px); }
   .toa { position: relative; height: 330px; }
-  .toa b { position: absolute; inset: 124px 0 62px; display: grid; place-items: center; background: var(--c); border: 9px solid #3a2a55; border-radius: 26px; font: 700 96px/1 Mau; }
+  .toa b { position: absolute; inset: 124px 0 62px; display: grid; place-items: center; background: var(--c); border: 9px solid #3a2a55; border-radius: 26px; font: 700 74px/1 Mau; padding-bottom: 22px; }
   .khach { position: absolute; inset: 0 10px auto; height: 140px; display: flex; justify-content: center; }
   i { position: absolute; bottom: 14px; left: 60px; width: 88px; height: 88px; border-radius: 50%; background: radial-gradient(#3a2a55 14%, #ffc67e 16%); border: 9px solid #3a2a55; } .s { left: auto; right: 60px; }
 </style>

@@ -1,9 +1,18 @@
 import { svelte } from '@sveltejs/vite-plugin-svelte'
 import { VitePWA } from 'vite-plugin-pwa'
-import { readdirSync, rmSync } from 'node:fs'
+import { createHash } from 'node:crypto'
+import { readdirSync, readFileSync, rmSync } from 'node:fs'
 import { defineConfig } from 'vitest/config'
 
+// Kho ngoại tuyến đổi tên khi hình hoặc tiếng đổi, để máy đã mở trang nhận giọng mới dù tên tệp giữ nguyên
+const h = createHash('sha1')
+for (const d of ['public/audio', 'public/img'])
+  for (const f of readdirSync(d, { recursive: true, withFileTypes: true }).filter((f) => f.isFile() && !f.name.endsWith('.png')))
+    h.update(f.name).update(readFileSync(`${f.parentPath}/${f.name}`))
+const KHO = `noi-dung-${h.digest('hex').slice(0, 8)}`
+
 export default defineConfig({
+  define: { __KHO__: JSON.stringify(KHO) },
   base: './',
   plugins: [
     svelte(),
@@ -28,7 +37,7 @@ export default defineConfig({
         runtimeCaching: [{
           urlPattern: ({ url, sameOrigin }) => sameOrigin && /\/(audio|img)\//.test(url.pathname),
           handler: 'CacheFirst',
-          options: { cacheName: 'noi-dung', cacheableResponse: { statuses: [200] } },
+          options: { cacheName: KHO, cacheableResponse: { statuses: [200] } },
         }],
       },
     }),

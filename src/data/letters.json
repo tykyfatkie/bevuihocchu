@@ -18,7 +18,7 @@
    "lower": "ă",
    "upper": "Ă",
    "sound": "á",
-   "color": "#37E637",
+   "color": "#57C757",
    "words": [
     "ang-ten",
     "an-com",
@@ -70,7 +70,7 @@
    "lower": "d",
    "upper": "D",
    "sound": "dờ",
-   "color": "#76E637",
+   "color": "#7FC757",
    "words": [
     "de-1",
     "dua-1",
@@ -96,7 +96,7 @@
    "lower": "e",
    "upper": "E",
    "sound": "e",
-   "color": "#37E689",
+   "color": "#57C78B",
    "words": [
     "em-be",
     "en",
@@ -213,7 +213,7 @@
    "lower": "o",
    "upper": "O",
    "sound": "o",
-   "color": "#37E667",
+   "color": "#57C775",
    "words": [
     "ong",
     "tho",
@@ -252,7 +252,7 @@
    "lower": "p",
    "upper": "P",
    "sound": "pờ",
-   "color": "#A1E637",
+   "color": "#9AC757",
    "words": [
     "pin",
     "pi-a-no",
@@ -278,7 +278,7 @@
    "lower": "r",
    "upper": "R",
    "sound": "rờ",
-   "color": "#37E65E",
+   "color": "#57C76F",
    "words": [
     "rua",
     "ran",
@@ -369,7 +369,7 @@
    "lower": "y",
    "upper": "Y",
    "sound": "i dài",
-   "color": "#C2E637",
+   "color": "#B0C757",
    "words": [
     "y-ta",
     "yem",

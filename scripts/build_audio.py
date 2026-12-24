@@ -1,5 +1,8 @@
-"""Tao 418 tep giong may tam. Chay lai thi chi lam cac tep con thieu (them --lam-lai de cat va can lai tat ca)."""
-import asyncio, json, os, subprocess, sys
+"""Tao 418 tep giong may tam bang edge-tts. Chay lai thi chi lam cac tep con thieu.
+
+Gop 8 cau vao mot yeu cau roi cat theo moc thoi gian cua tung cau, vi goi tung cau hay bi dich vu ngat.
+"""
+import asyncio, json, os, re, subprocess
 import numpy as np
 import edge_tts
 VOICE, RATE, SR = 'vi-VN-HoaiMyNeural', '-15%', 24000
@@ -16,29 +19,42 @@ def lines():
     for g in ('net', 'chung'):
         for k, t in sp[g].items(): out[f'{g}/{k}'] = t
     return out
-def finish(raw, dst):
-    pcm = subprocess.run(['ffmpeg', '-v', 'error', '-i', raw, '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
-    x = np.frombuffer(pcm, 'f4').copy(); n = 240; e = np.sqrt((x[:len(x)//n*n].reshape(-1, n)**2).mean(1))
+def pcm(mp3):
+    r = subprocess.run(['ffmpeg', '-v', 'error', '-i', '-', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], input=mp3, capture_output=True, check=True)
+    return np.frombuffer(r.stdout, 'f4')
+def finish(x, dst):
+    """Cat khoang lang hai dau, can do to, nen MP3 64 kbps"""
+    n = 240; e = np.sqrt((x[:len(x)//n*n].reshape(-1, n)**2).mean(1))
     on = np.nonzero(e > max(e.max()*.02, 1e-4))[0]
-    x = x[max(0, on[0]*n-n):min(len(x), (on[-1]+1)*n+n*8)]; loud = np.sqrt((e[e > e.max()*.15]**2).mean())
-    x = np.tanh(x*(.14/loud)*1.02); f = min(n, len(x)); x[:f] *= np.linspace(0, 1, f); x[-f*4:] *= np.linspace(1, 0, len(x[-f*4:]))
+    x = x[max(0, on[0]*n-n):min(len(x), (on[-1]+1)*n+n*8)]; e = e[on[0]:on[-1]+1]
+    x = np.tanh(x*.14/np.sqrt((e[e > e.max()*.15]**2).mean()))
+    x[:n] *= np.linspace(0, 1, n); x[-n*4:] *= np.linspace(1, 0, n*4)
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-c:a', 'libmp3lame', '-b:a', '64k', '-map_metadata', '-1', dst], input=x.astype('f4').tobytes(), check=True)
+word = lambda t: re.sub(r'\W', '', t).lower()
+async def batch(items):
+    text = '\n'.join(t if t[-1] in '.!?' else t+'.' for _, t in items); mp3 = b''; marks = []
+    async for c in edge_tts.Communicate(text, VOICE, rate=RATE, boundary='SentenceBoundary').stream():
+        if c['type'] == 'audio': mp3 += c['data']
+        else: marks.append((c['offset']/1e7, (c['offset']+c['duration'])/1e7, word(c['text'])))
+    x = pcm(mp3); cuts = []
+    for k, t in items:  # mot cau co the gom nhieu moc
+        got = ''; a = marks[0][0]
+        while got != word(t):
+            m = marks.pop(0); got += m[2]; b = m[1]
+            assert word(t).startswith(got), (t, got)
+        cuts.append((k, x[max(0, int((a-.04)*SR)):int(b*SR)]))
+    assert not marks
+    for k, c in cuts: finish(c, f'public/audio/vi/{k}.mp3')
 async def main():
-    A = lines(); assert len(A) == 418, len(A); redo = '--lam-lai' in sys.argv; sem = asyncio.Semaphore(2); fail = []; done = 0
-    async def one(k, t):
-        nonlocal done
-        raw, dst = f'.cache/tts/{k}.mp3', f'public/audio/vi/{k}.mp3'; os.makedirs(os.path.dirname(raw), exist_ok=True)
+    A = lines(); assert len(A) == 418, len(A)
+    todo = [(k, t) for k, t in A.items() if not os.path.exists(f'public/audio/vi/{k}.mp3')]
+    groups = [todo[i:i+8] for i in range(0, len(todo), 8)]; sem = asyncio.Semaphore(1)
+    async def one(i, g):
         async with sem:
-            for a in range(1):  # dich vu hay ngat; moi luot thu mot lan, chay lai de lam tiep
-                if os.path.exists(raw) and os.path.getsize(raw) > 1000: break
-                try:
-                    await asyncio.wait_for(edge_tts.Communicate(t, VOICE, rate=RATE).save(raw+'.tmp'), 30); os.replace(raw+'.tmp', raw); await asyncio.sleep(.6)
-                except Exception as ex:
-                    if a == 0: fail.append(k); await asyncio.sleep(1.5); return
-                    continue
-            if redo or not os.path.exists(dst): await asyncio.to_thread(finish, raw, dst)
-            done += 1
-            if done % 60 == 0: print(done, flush=True)
-    await asyncio.gather(*(one(k, t) for k, t in sorted(A.items(), key=lambda x: (x[0].split('/')[0] not in ('chung', 'net', 'tu', 'l', 'm', 'bai'))))); print('xong', done, 'hong', len(fail))
+            for a in range(8):
+                try: await asyncio.wait_for(batch(g), 180); print('nhom', i+1, '/', len(groups), flush=True); return
+                except Exception as ex: print('thu lai', i+1, type(ex).__name__, str(ex)[:90], flush=True); await asyncio.sleep(2)
+    await asyncio.gather(*(one(i, g) for i, g in enumerate(groups)))
+    print('con thieu', sum(not os.path.exists(f'public/audio/vi/{k}.mp3') for k in A))
 asyncio.run(main())
