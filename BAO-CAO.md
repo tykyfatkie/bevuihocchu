@@ -4,13 +4,13 @@ Cập nhật 24/12/2026, nhánh `feat/29-chu`.
 
 ## Tình trạng
 
-29 chữ × 8 bước chạy được từ đầu đến cuối. **Giọng đọc chưa đủ:** mới có một phần trong 418 tệp, vì dịch vụ `edge-tts` liên tục ngắt giọng tiếng Việt. Chỗ thiếu tệp thì trang im lặng nhưng vẫn hiện chữ và vẫn chơi tiếp được. Chạy lệnh dưới đây để tạo tiếp phần còn thiếu:
+29 chữ × 8 bước chạy được từ đầu đến cuối, đủ hình và đủ 418 tệp giọng đọc (giọng máy tạm).
+
+Dịch vụ `edge-tts` hay ngắt giọng tiếng Việt. Nếu cần tạo lại, xóa tệp muốn làm lại rồi chạy lệnh dưới, chạy nhiều lần đến khi báo `con thieu 0`:
 
 ```powershell
 .\.venv\Scripts\python scripts\build_audio.py
 ```
-
-Xem còn thiếu tệp nào bằng `npm test`.
 
 ## Đã kiểm tra
 
@@ -21,8 +21,9 @@ Xem còn thiếu tệp nào bằng `npm test`.
 | Tô vốt nhanh nhận; tô ngược, đi tắt không tính | Đạt |
 | Thả sai thì mảnh về chỗ cũ, sai 2 lần ô đúng sáng | Đạt |
 | Không gửi yêu cầu nào ra ngoài | Đạt khi chơi trọn L và M |
-| Học khi mất mạng | Hình và mã chạy đủ. Test còn báo lỗi vì thiếu tệp giọng |
+| Học khi mất mạng | Đạt trên Chromium: ngắt mạng, tải lại trang, chữ đang học vẫn đủ hình và tiếng |
 | Dấu Ắ Ấ Ộ Ự Ỵ | Đủ trong Mali và Andika. Playwrite VN chỉ dùng cho chữ mẫu viết thường |
+| 418 tệp giọng | Đủ tệp, độ dài khớp với số tiếng trong câu. Chưa có người nghe |
 | 87 dạng chữ | Đạt kiểm tra tự động và đã xem ảnh từng dạng |
 
 | Dung lượng, tốc độ | Đo được | Tối đa |
@@ -30,6 +31,7 @@ Xem còn thiếu tệp nào bằng `npm test`.
 | JavaScript lần đầu (Brotli) | 34 KB | 60 KB |
 | Lần mở đầu tiên, gồm phần lưu ngoại tuyến | 273 KB | 400 KB |
 | Nhạc nền | 845 KB | 1 MB |
+| Một chữ, chữ nặng nhất (Â) | 725 KB | 1,5 MB |
 | Trang bìa trên 4G giả lập | 0,8 giây | 2,5 giây |
 
 Test đi hết 8 bước chạy với bộ hẹn giờ tua nhanh 4–10 lần, không phải tốc độ thật.
