@@ -16,6 +16,7 @@
     "@fontsource/andika": "^5.3.1",
     "@fontsource/mali": "^5.3.1",
     "canvas-confetti": "^1.9.4",
+    "gsap": "^3.15.1",
     "howler": "^2.2.4",
     "svelte": "^5.63.0"
   },

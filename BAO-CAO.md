@@ -28,8 +28,8 @@ Dịch vụ `edge-tts` hay ngắt giọng tiếng Việt. Nếu cần tạo lạ
 
 | Dung lượng, tốc độ | Đo được | Tối đa |
 | --- | --- | --- |
-| JavaScript lần đầu (Brotli) | 34 KB | 60 KB |
-| Lần mở đầu tiên, gồm phần lưu ngoại tuyến | 273 KB | 400 KB |
+| JavaScript lần đầu (Brotli) | 35 KB | 60 KB |
+| Lần mở đầu tiên, gồm phần lưu ngoại tuyến | 301 KB | 400 KB |
 | Nhạc nền | 845 KB | 1 MB |
 | Một chữ, chữ nặng nhất (Â) | 725 KB | 1,5 MB |
 | Trang bìa trên 4G giả lập | 0,8 giây | 2,5 giây |
@@ -45,6 +45,13 @@ Test đi hết 8 bước chạy với bộ hẹn giờ tua nhanh 4–10 lần, k
   - Viết tay i, t, u, ư, y, p không có nét hất đầu.
   - Viết tay m, n bắt đầu bằng nét thẳng đứng, không phải móc xuôi.
   - Chữ t in thường là nét móc ngược, không phải thẳng đứng.
+
+## Hiệu ứng (GSAP)
+
+- Đổi màn lớn: mây khép lại, hiện chữ sắp học rồi mở ra, khoảng 1,5 giây. Các bước cùng khung cảnh thì trượt ngang.
+- Rê chuột: nút và thẻ nhô lên, hình hoặc biểu tượng lắc nhẹ. Chỉ chạy với chuột, không chạy khi chạm.
+- Máy bật "giảm chuyển động" thì đổi màn ngay, không có hiệu ứng.
+- GSAP dùng giấy phép "Standard no charge" của gsap.com, không phải MIT. Đọc lại điều khoản trước khi bán sản phẩm.
 
 ## Cần người duyệt
 

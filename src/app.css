@@ -18,6 +18,9 @@ img, svg { display: block; pointer-events: none; -webkit-user-drag: none; }
 .nut svg { flex: none; }
 .the { position: relative; background: var(--giay); border-radius: 36px; box-shadow: var(--bong); }
 .the::before { content: ''; position: absolute; z-index: 2; top: -20px; left: 50%; width: 130px; height: 42px; margin-left: -65px; background: #f7d98ccc; transform: rotate(-3deg); clip-path: polygon(0 0, 4% 20%, 0 40%, 4% 60%, 0 80%, 4% 100%, 96% 100%, 100% 80%, 96% 60%, 100% 40%, 96% 20%, 100% 0); pointer-events: none; }
+/* Rê chuột: GSAP đổi hai biến này, tách khỏi transform để không đụng kéo thả và hiệu ứng nhấp nháy */
+button { --phong: 1; --nhac: 0px; scale: var(--phong); translate: 0 var(--nhac); }
+html[data-che] .vao { animation-play-state: paused; }
 .rung { animation: rung .45s; }
 .sang { animation: sang 1s infinite alternate; }
 .vao { animation: vao .4s backwards; }

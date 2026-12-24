@@ -1,6 +1,7 @@
 <script lang="ts" module>
   export const SCENES = ['vuon', 'nha-may', 'rung', 'ga'] as const
   export type SceneName = (typeof SCENES)[number]
+  export const sceneOf = (step: number): SceneName => (step === 6 ? 'nha-may' : step === 7 ? 'rung' : step === 8 ? 'ga' : 'vuon')
   export const sceneUrl = (n: SceneName) => `${import.meta.env.BASE_URL}img/scene/${n}.webp`
 </script>
 <script lang="ts">

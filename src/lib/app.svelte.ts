@@ -1,6 +1,7 @@
 import { assetsOf, letterOf } from './content.ts'
-import { SCENES, sceneUrl } from '../components/Scene.svelte'
+import { SCENES, sceneOf, sceneUrl } from '../components/Scene.svelte'
 import { stopVoice } from './audio.svelte.ts'
+import { change } from './fx.ts'
 import { saved, setStep, STEPS } from './progress.svelte.ts'
 
 export const POSES = ['vay-tay', 'dang-noi', 'lang-nghe', 'chi-tay', 'cam-but', 'tho-may', 'vui-mung', 'nghi-ngoi'] as const
@@ -23,14 +24,20 @@ export const openLetter = (id: string) => go(`chu/${id}/${saved.step[id] ?? 1}`)
 export function startRouter() {
   // Mở lại trang thì luôn về trang bìa, vì trình duyệt cần một cú chạm mới cho phát tiếng.
   if (!location.hash.startsWith('#/duyet')) history.replaceState(null, '', '#/')
-  const on = () => {
+  const on = (first = false) => {
     stopVoice()
     let r = parseRoute(location.hash)
     if (!ui.started && r.name === 'chu') r = { name: 'bia' }
-    ui.nudge = false; ui.route = r
-    if (r.name === 'chu') { setStep(r.id, r.step); keepOffline(r.id) }
+    ui.nudge = false
+    const show = () => { ui.route = r; if (r.name === 'chu') { setStep(r.id, r.step); keepOffline(r.id) } }
+    const was = ui.route
+    if (first || r.name === 'duyet') return show()
+    // cùng một chữ, cùng khung cảnh thì chỉ trượt nội dung; còn lại thì mây khép mở
+    const near = r.name === 'chu' && was.name === 'chu' && was.id === r.id && sceneOf(was.step) === sceneOf(r.step)
+    const l = r.name === 'chu' ? letterOf(r.id) : null
+    change(near ? 'truot' : 'may', r.name === 'chu' && was.name === 'chu' && r.step < was.step ? -1 : 1, show, l && { text: `${l.upper} ${l.lower}`, color: l.color })
   }
-  on(); addEventListener('hashchange', on)
+  on(true); addEventListener('hashchange', () => on())
 }
 
 const kept = new Set<string>()

@@ -10,7 +10,13 @@ export async function start(p: Page) {
   await p.goto('/'); await p.getByRole('button', { name: 'Bắt đầu' }).click({ force: true })
   await expect(p.getByRole('heading', { name: 'Chọn nhà chữ' })).toBeVisible()
 }
-export const open = (p: Page, id: string, step: number) => p.evaluate((h) => { location.hash = h }, `#/chu/${id}/${step}`)
+/** Chờ hiệu ứng chuyển cảnh chạy xong. */
+export const settled = (p: Page) => p.evaluate(async () => {
+  const frame = () => new Promise((r) => requestAnimationFrame(r))
+  for (let i = 0; i < 3; i++) await frame()
+  while ('chuyen' in document.documentElement.dataset) await frame()
+})
+export const open = async (p: Page, id: string, step: number) => { await p.evaluate((h) => { location.hash = h }, `#/chu/${id}/${step}`); await settled(p) }
 const done = (p: Page) => expect(p.getByRole('button', { name: 'Tiếp tục' })).toBeVisible({ timeout: 60_000 })
 
 async function drag(p: Page, from: import('@playwright/test').Locator, to: import('@playwright/test').Locator) {
@@ -56,7 +62,7 @@ export async function train(p: Page, id: string, way: 'keo' | 'cham') {
 export async function playAll(p: Page, id: string, way: 'keo' | 'cham', shot?: (n: string) => Promise<unknown>) {
   const l = data.letters.find((x: { id: string }) => x.id === id)
   await open(p, id, 1)
-  const next = async () => { await done(p); await shot?.('xong'); await p.getByRole('button', { name: 'Tiếp tục' }).click({ force: true }) }
+  const next = async () => { await done(p); await shot?.('xong'); await p.getByRole('button', { name: 'Tiếp tục' }).click({ force: true }); await settled(p) }
   const click = async (n: string | RegExp, exact = true) => p.getByRole('main').getByRole('button', { name: n, exact }).click({ force: true })
   await expect(p.getByRole('main').getByRole('button', { name: /In hoa/ })).toBeVisible(); await shot?.('1')
   for (const f of [/In hoa/, /In thường/, /Viết tay/]) await click(f)

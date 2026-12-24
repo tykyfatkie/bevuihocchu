@@ -2,6 +2,7 @@
   import { onMount } from 'svelte'
   import { go, openLetter, ui } from '../lib/app.svelte.ts'
   import { say, sayAll, sfx, voice } from '../lib/audio.svelte.ts'
+  import { slide } from '../lib/fx.ts'
   import { lessons, letterOf, letters } from '../lib/content.ts'
   import { currentLesson, isLit, saved, starsOf } from '../lib/progress.svelte.ts'
   import Icon from '../components/Icon.svelte'
@@ -15,6 +16,7 @@
   const now = currentLesson()
   let page = $state(pages.findIndex((p) => p.includes(now)))
   const next = $derived(letters.find((l) => pages[page].some((s) => s.letters.includes(l.id)) && !isLit(l.id))?.id)
+  let way = $state(0)
   let greeted = false
   onMount(() => {
     let alive = true
@@ -27,7 +29,7 @@
   function turn(d: number) {
     const p = page + d
     if (p < 0 || p >= pages.length) return
-    page = p; sfx('cham')
+    way = d; page = p; sfx('cham')
     if (!voice.speaking) say('chung/chon-nha')
   }
   let sx = 0, swiped = false
@@ -39,8 +41,8 @@
 <Speech />
 <div class="pho" role="group" aria-label="Các nhà chữ" onpointerdown={down} onpointerup={up}>
   {#key page}
-    {#each pages[page] as ls}
-      <section class="the vao">
+    {#each pages[page] as ls, i}
+      <section class="the" class:vao={!way} use:slide={{ dir: way, delay: i * 0.08 }}>
         {#each ls.letters as id}{@const l = letterOf(id)}
           <button class="nha" class:sang={ui.nudge && id === next} class:lit={isLit(id)} style="--c:{l.color}" aria-label="Nhà chữ {l.lower}" onclick={() => { if (!swiped) { sfx('cham'); openLetter(id) } }}>
             <svg viewBox="0 0 300 300" width="300" height="300"><path d="M214 40h34v66h-34z" fill="#C9785A" /><path d="M36 128h228v152q0 10-10 10H46q-10 0-10-10z" fill={isLit(id) ? '#FFF0B3' : '#FBF6EC'} stroke="#3a2a55" stroke-width="7" /><path d="M150 14L10 132q-6 14 12 14h256q18 0 12-14z" fill="var(--c)" stroke="#3a2a55" stroke-width="7" stroke-linejoin="round" />

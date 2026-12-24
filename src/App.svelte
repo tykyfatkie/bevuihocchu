@@ -5,6 +5,8 @@
   import Mascot from './components/Mascot.svelte'
   import Cover from './screens/Cover.svelte'
 
+  // Hiệu ứng GSAP tải sau, không làm chậm trang bìa
+  let Curtain = $state<typeof import('./components/Curtain.svelte').default>()
   let portrait = $state(false)
   let idle = 0
   function fit() {
@@ -26,6 +28,7 @@
   }
   onMount(() => {
     fit(); startRouter(); rest()
+    import('./components/Curtain.svelte').then((m) => (Curtain = m.default), () => {})
     addEventListener('resize', fit); addEventListener('pointerdown', touch, true); addEventListener('keydown', touch, true)
     addEventListener('contextmenu', (e) => e.preventDefault())
   })
@@ -44,6 +47,7 @@
     {#await lazy[ui.route.name]() then { default: C }}<C />{/await}
   {/if}
 </div>
+{#if Curtain}<Curtain />{/if}
 {#if portrait}
   <button class="xoay" onclick={() => ui.started && say('chung/xoay-may', false)}>
     <div class="m"><Mascot pose="chi-tay" /></div>

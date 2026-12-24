@@ -38,7 +38,7 @@
   onMount(() => { ui.pose = 'tho-may'; say('chung/lap-net'); return () => { live = false } })
 </script>
 <div class="tren">
-  <button class="the b" class:sang={(ui.nudge && s.picked) || (s.hint && s.picked)} use:slot={'bang'} aria-label="Bảng lắp chữ {letter.lower} {FORMS[k].label.toLowerCase()}">
+  <button class="the b" data-yen class:sang={(ui.nudge && s.picked) || (s.hint && s.picked)} use:slot={'bang'} aria-label="Bảng lắp chữ {letter.lower} {FORMS[k].label.toLowerCase()}">
     <svg viewBox="0 0 1000 1000" width="560" height="560">
       <clipPath id="vien-lap"><path d={f.o} /></clipPath><path d={f.o} fill="#efe8f7" stroke="#8b7ba8" stroke-width="14" stroke-dasharray="22 16" paint-order="stroke" />
       {#each parts as d, i (k + '-' + i)}{#if placed.includes(`net-${i}`)}<path class="l" {d} stroke={C[i % 4]} stroke-width={f.w} clip-path="url(#vien-lap)" />{/if}{/each}

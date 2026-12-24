@@ -37,6 +37,7 @@ Các script sinh nội dung chạy bằng Python trong `.venv` (`edge-tts fontto
 ## Công nghệ
 
 - TypeScript, Svelte 5, Vite; xuất trang tĩnh.
+- GSAP: chỉ dùng trong `Curtain.svelte` (chuyển cảnh, rê chuột), tải sau trang bìa. Nơi khác gọi qua `lib/fx.ts`.
 - Howler (âm thanh), canvas-confetti, vite-plugin-pwa (học khi mất mạng), Fontsource, Vitest và Playwright (test). Biểu tượng Lucide chép đường nét vào `Icon.svelte`.
 - Kéo thả viết bằng Pointer Events. Không thêm thư viện kéo thả, game engine, Rive hay Lottie.
 - Chữ mẫu và nét chữ là HTML hoặc SVG, không nằm trong ảnh.
@@ -52,6 +53,7 @@ src/
   lib/audio.svelte.ts       giọng đọc, nhạc, tiếng động
   lib/progress.svelte.ts tiến độ
   lib/dnd.svelte.ts    kéo thả hoặc chạm hai lần, dùng chung
+  lib/fx.ts            cầu nối hiệu ứng GSAP
   lib/app.svelte.ts    điều hướng, lưu ngoại tuyến
   components/          Mascot, Scene, Speech, TopBar, Glyph, FormTabs...
   screens/             Cover, Houses, Lesson, Parents, Review

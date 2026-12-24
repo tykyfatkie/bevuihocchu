@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
-import { data, hurry, open, start } from './play.ts'
+import { data, hurry, open, settled, start } from './play.ts'
 
 type Ev = { type: string; key: string }
 const spy = (p: Page) => p.addInitScript(() => { const w = window as unknown as { ev: unknown[] }; w.ev = []; addEventListener('bvhc:voice', (e) => w.ev.push((e as CustomEvent).detail)) })
@@ -68,4 +68,24 @@ test('màn hình dọc hiện lời nhắc xoay máy', async ({ page }) => {
 test('tắt nhạc, tắt tiếng được nhớ lại', async ({ page }) => {
   await start(page); await page.getByRole('button', { name: 'Tắt nhạc' }).click(); await page.getByRole('button', { name: 'Tắt tiếng' }).click()
   await start(page); await expect(page.getByRole('button', { name: 'Bật nhạc' })).toBeVisible(); await expect(page.getByRole('button', { name: 'Bật tiếng' })).toBeVisible()
+})
+test('bấm dồn dập lúc chuyển cảnh thì vào đúng màn chọn sau cùng, không kẹt mây', async ({ page }) => {
+  await start(page); await settled(page)
+  for (const h of ['#/chu/a/1', '#/nha', '#/chu/b/6', '#/chu/m/3', '#/chu/m/4', '#/chu/m/5']) { await page.evaluate((h) => { location.hash = h }, h); await page.waitForTimeout(130) }
+  await settled(page)
+  await expect(page.getByTestId('to')).toHaveAttribute('aria-label', 'Tô chữ m')
+  await expect(page.locator('.man')).toBeHidden(); await expect(page.locator('.buoc')).toHaveCSS('opacity', '1')
+})
+test('máy bật giảm chuyển động thì đổi màn ngay, không có mây', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' }); await start(page)
+  await page.evaluate(() => { location.hash = '#/chu/m/3' })
+  await expect(page.getByRole('button', { name: 'Mèo' })).toBeVisible()
+  expect(await page.evaluate(() => 'chuyen' in document.documentElement.dataset)).toBe(false)
+  await page.getByRole('button', { name: 'Mèo' }).hover(); await page.waitForTimeout(400)
+  await expect(page.getByRole('button', { name: 'Mèo' })).toHaveCSS('scale', '1')
+})
+test('rê chuột thì thẻ nhô lên, rời ra thì về cũ', async ({ page }) => {
+  await start(page); await open(page, 'm', 3); const b = page.getByRole('button', { name: 'Mèo' })
+  await b.hover(); await expect(b).toHaveCSS('scale', '1.06')
+  await page.mouse.move(5, 5); await expect(b).toHaveCSS('scale', '1')
 })

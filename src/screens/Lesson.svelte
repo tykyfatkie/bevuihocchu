@@ -1,11 +1,12 @@
 <script lang="ts">
   import { untrack } from 'svelte'
   import { go, rest, ui } from '../lib/app.svelte.ts'
+  import { slide } from '../lib/fx.ts'
   import { hushMusic, praise, preloadVoice, sayAll, sfx } from '../lib/audio.svelte.ts'
   import { letterOf, letters, loadForms, wordImg } from '../lib/content.ts'
   import { addStar, starsOf, STEPS } from '../lib/progress.svelte.ts'
   import Icon from '../components/Icon.svelte'
-  import Scene, { type SceneName } from '../components/Scene.svelte'
+  import Scene, { sceneOf } from '../components/Scene.svelte'
   import Speech from '../components/Speech.svelte'
   import Star from '../components/Star.svelte'
   import TopBar from '../components/TopBar.svelte'
@@ -20,7 +21,7 @@
   const letter = $derived(letterOf(id))
   const forms = $derived(loadForms(id))
   const Comp = $derived(LOAD[step - 1]())
-  const scene: SceneName = $derived(step === 6 ? 'nha-may' : step === 7 ? 'rung' : step === 8 ? 'ga' : 'vuon')
+  const scene = $derived(sceneOf(step))
   let doneAt = $state(''), finished = $state(false)
   const key = $derived(`${id}/${step}`)
   const done = $derived(doneAt === key)
@@ -76,7 +77,7 @@
 {:else}
   <main style="--c:{letter.color}">
     {#await Promise.all([Comp, forms]) then [{ default: Step }, f]}
-      {#key key}<Step {letter} forms={f} done={finish} />{/key}
+      {#key key}<div class="buoc" use:slide><Step {letter} forms={f} done={finish} /></div>{/key}
     {:catch}<p class="the loi">Không tải được bài này. Bạn kiểm tra mạng rồi mở lại nhé.</p>{/await}
   </main>
   <button class="nut tiep" class:chinh={done} class:sang={done} onclick={next}>{done ? 'Tiếp tục' : 'Bỏ qua'} <Icon name="right" size={72} /></button>
@@ -86,6 +87,7 @@
   nav button { width: 100px; height: 94px; display: grid; place-items: center; border-radius: 50%; }
   .now { background: #8e73c755; box-shadow: 0 0 0 6px #8e73c7; }
   main { position: absolute; left: 480px; top: 150px; width: 1400px; height: 710px; }
+  .buoc { position: absolute; inset: 0; }
   .tiep { position: absolute; right: 40px; top: 878px; min-width: 350px; }
   .loi { padding: 60px; margin: 100px; }
   .het { position: absolute; left: 480px; width: 1400px; top: 150px; display: grid; justify-items: center; }
