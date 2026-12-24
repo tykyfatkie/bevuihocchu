@@ -1,0 +1,41 @@
+{
+ "letter": {
+  "am": "{S}",
+  "gioi-thieu": "Đây là chữ {s}. Chữ {s} có ba cách viết đấy!",
+  "in-hoa": "Chữ {s} in hoa",
+  "in-thuong": "Chữ {s} in thường",
+  "viet-tay": "Chữ {s} viết tay",
+  "lap-in-thuong": "Tuyệt vời! Bây giờ mình lắp chữ {s} in thường nhé!",
+  "lap-viet-tay": "Giỏi quá! Còn chữ {s} viết tay nữa thôi!",
+  "tim-chu": "Con tìm giúp bạn 5 chữ {s} nhé!",
+  "ket-thuc": "Hoan hô! Con đã làm quen với chữ {s} rồi!"
+ },
+ "bai": "Xin chào! Hôm nay chúng mình cùng khám phá {list} nhé!",
+ "net": {
+  "thang-dung": "Nét thẳng đứng", "thang-ngang": "Nét thẳng ngang", "xien-trai": "Nét xiên trái", "xien-phai": "Nét xiên phải",
+  "cong-kin": "Nét cong kín", "cong-ho-phai": "Nét cong hở phải", "cong-ho-trai": "Nét cong hở trái",
+  "moc-xuoi": "Nét móc xuôi", "moc-nguoc": "Nét móc ngược", "moc-hai-dau": "Nét móc hai đầu",
+  "khuyet-xuoi": "Nét khuyết xuôi", "khuyet-nguoc": "Nét khuyết ngược",
+  "hat": "Nét hất", "vong-xoan": "Nét vòng xoắn", "cham": "Nét chấm", "rau": "Nét râu", "mu": "Dấu mũ", "cong-nho": "Nét cong nhỏ"
+ },
+ "chung": {
+  "chon-nha": "Con muốn vào nhà chữ nào?",
+  "nghe-doc": "Con hãy nghe và thử đọc cùng bạn nhé!",
+  "doc-nao": "Con đọc nào!",
+  "cham-hinh": "Con chạm vào từng hình để nghe tên nhé!",
+  "xem-net": "Con xem bạn viết từng nét nhé!",
+  "to-chu": "Con đặt ngón tay vào chấm xanh và đồ theo nét đứt nhé!",
+  "net-tiep": "Con nhấc tay lên, mình viết nét tiếp theo nhé!",
+  "lap-net": "Con chọn nét còn thiếu để lắp vào chữ nhé!",
+  "len-tau": "Mỗi bạn lên đúng toa của mình nhé!",
+  "toa-nao": "Bạn này lên toa nào nhỉ?",
+  "dung-roi": "Đúng rồi!",
+  "gioi-qua": "Giỏi quá!",
+  "tuyet-voi": "Tuyệt vời!",
+  "lam-tot": "Con làm tốt lắm!",
+  "thu-lai": "Gần đúng rồi, con thử lại nhé!",
+  "cho-sang": "Con chạm vào chỗ đang sáng nhé!",
+  "xoay-may": "Con xoay ngang máy nhé!",
+  "nghi-tay": "Con nghỉ mắt một chút rồi mình chơi tiếp nhé!"
+ }
+}

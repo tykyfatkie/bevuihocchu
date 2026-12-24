@@ -2,12 +2,31 @@
 
 Web giúp bé 4–6 tuổi nhận mặt, nghe, đọc theo và tô 29 chữ cái tiếng Việt, mỗi chữ 8 bước chơi ngắn.
 
-`overview.md` là đặc tả gốc. Đọc phần liên quan trước khi làm một màn hình hoặc nhập nội dung (từ vựng, thứ tự nét, lời đọc, prompt ảnh). File này chỉ ghi các quy tắc luôn phải giữ; nếu hai file mâu thuẫn, hỏi lại người dùng.
+`overview.md` là đặc tả gốc. Đọc phần liên quan trước khi làm một màn hình hoặc nhập nội dung (từ vựng, thứ tự nét, lời đọc, prompt ảnh). File này chỉ ghi các quy tắc luôn phải giữ; nếu mâu thuẫn, ưu tiên bảng "Đã chốt" trong `PLAN.md`, rồi đến file này.
 
 ## Trạng thái
 
-- Chưa có mã nguồn. Khi khởi tạo dự án, bổ sung các lệnh chạy, build và test thật vào file này.
-- Thứ tự làm: trọn bài L – M đủ 8 bước → cho bé chơi thử → giáo viên duyệt nội dung → nhân ra 14 bài → thu giọng thật → phần đánh vần. Không làm trước các bài khác khi L – M chưa xong.
+- Bản 29 chữ đã chạy được. Việc còn lại và phần cần người duyệt ghi ở `BAO-CAO.md`.
+- `PLAN.md` là kế hoạch và các quyết định đã chốt. Phần đánh vần làm sau.
+
+## Lệnh
+
+```powershell
+npm run dev        # chạy thử; mở thêm #/duyet để xem nét, hình và nghe từng câu
+npm run build      # xuất dist/
+npm run preview    # xem bản build ở cổng 4173
+npm run check      # kiểm tra kiểu
+npm test           # test dữ liệu, bộ tô, tệp giọng
+npm run e2e        # Playwright trên bản build: phải build trước
+node scripts/budget.mjs   # đo dung lượng sau build
+```
+
+Các script sinh nội dung chạy bằng Python trong `.venv` (`edge-tts fonttools brotli numpy pillow scikit-image`):
+
+- `gen_data.py` → `letters.json`, `words.json`. Sửa nội dung ở script này, không sửa JSON.
+- `build_fonts.py` → font rút gọn. Chạy trước `build_strokes.py`, script dựng nét và tự kiểm tra 87 dạng chữ.
+- `build_audio.py` → giọng đọc, chỉ tạo tệp còn thiếu. `build_music.py` → nhạc và tiếng động.
+- `mascot.mjs`, `scenes.mjs`, `art.mjs`, `fetch_images.mjs` → hình WebP. PNG gốc nằm cạnh WebP, không đưa vào git và bản build.
 
 ## Ràng buộc phạm vi
 
@@ -18,22 +37,29 @@ Web giúp bé 4–6 tuổi nhận mặt, nghe, đọc theo và tô 29 chữ cái
 ## Công nghệ
 
 - TypeScript, Svelte 5, Vite; xuất trang tĩnh.
-- Howler (âm thanh), canvas-confetti, `@lucide/svelte`, vite-plugin-pwa (học khi mất mạng), Fontsource, Playwright (test).
+- GSAP: chỉ dùng trong `Curtain.svelte` (chuyển cảnh, rê chuột), tải sau trang bìa. Nơi khác gọi qua `lib/fx.ts`.
+- Howler (âm thanh), canvas-confetti, vite-plugin-pwa (học khi mất mạng), Fontsource, Vitest và Playwright (test). Biểu tượng Lucide chép đường nét vào `Icon.svelte`.
 - Kéo thả viết bằng Pointer Events. Không thêm thư viện kéo thả, game engine, Rive hay Lottie.
 - Chữ mẫu và nét chữ là HTML hoặc SVG, không nằm trong ảnh.
 
-## Cấu trúc dự kiến
+## Cấu trúc
 
 ```text
 src/
-  data/letters.json    29 chữ: âm đọc, màu, từ vựng, nét
+  data/letters.json    29 chữ: âm đọc, màu, từ vựng
+  data/words.json      107 từ: tên tệp, nguồn hình
+  data/strokes/        đường tâm nét, mỗi chữ một tệp
   lib/tracer.ts        bộ tô chữ
-  lib/audio.ts         giọng đọc, nhạc, tiếng động
-  lib/progress.ts      tiến độ
-  components/          Mascot, SpeechBubble, PaperCard, BigButton, ProgressDots
-  screens/             Cover, Houses, Forms, Listen, Words, Strokes, Trace, Factory, Find, Train
+  lib/audio.svelte.ts       giọng đọc, nhạc, tiếng động
+  lib/progress.svelte.ts tiến độ
+  lib/dnd.svelte.ts    kéo thả hoặc chạm hai lần, dùng chung
+  lib/fx.ts            cầu nối hiệu ứng GSAP
+  lib/app.svelte.ts    điều hướng, lưu ngoại tuyến
+  components/          Mascot, Scene, Speech, TopBar, Glyph, FormTabs...
+  screens/             Cover, Houses, Lesson, Parents, Review
+  screens/steps/       Forms, Listen, Words, Strokes, Trace, Factory, Find, Train
 public/
-  img/words/  img/mascot/
+  img/words/  img/mascot/  img/scene/
   audio/vi/<chữ>/  audio/vi/tu/  audio/vi/bai/  audio/vi/chung/
 ```
 
@@ -99,10 +125,10 @@ Hình dùng WebP. Giọng đọc MP3 một kênh, 64 kbps, cắt khoảng lặng
 - Mở bài, tắt mạng, bài vẫn đủ hình và tiếng.
 - Danh sách nghiệm thu đầy đủ nằm ở `overview.md`.
 
-## Chưa chốt, hỏi trước khi làm
+## Bản tạm, cần người duyệt
 
-- Dùng cho trường hay gia đình (bản cho trường nên bỏ hẳn phần đánh vần); giọng Bắc hay Nam; quyền dùng hình thỏ mẫu.
-- Bước 6 với chữ chỉ có một nét (O, C, l in thường): chưa có cách chơi.
-- Bước 8: bài A Ă Â có 3 chữ nhưng đặc tả chỉ có 2 toa; "Tủ" thuộc cả T và U; "Nho" xếp cho O nhưng bắt đầu bằng N.
-- Màu riêng của 27 chữ còn lại, ngoài L `#43B05C` và M `#FF9F1C`.
-- Từ vựng, cách đọc (nhất là K, P, Q, Y) và thứ tự nét là bản nháp, cần giáo viên duyệt. Không tự sửa.
+Các quyết định thiết kế đã chốt nằm trong `PLAN.md`. Những phần sau là bản tạm:
+
+- Giọng máy `edge-tts` chỉ để thử, phải thay bằng giọng thật hoặc giọng có quyền thương mại trước khi phát hành. Giữ nguyên tên tệp khi thay.
+- 15 hình từ vựng trong `art/words/` là SVG tạm.
+- Từ vựng, cách đọc (nhất là K, P, Q, Y) và thứ tự nét cần giáo viên duyệt. Không tự sửa; ghi chỗ nghi ngờ vào `BAO-CAO.md`.

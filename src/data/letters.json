@@ -1,0 +1,677 @@
+{
+ "letters": [
+  {
+   "id": "a",
+   "lower": "a",
+   "upper": "A",
+   "sound": "a",
+   "color": "#EE7777",
+   "words": [
+    "ao",
+    "ao-ca",
+    "anh",
+    "anh-trai"
+   ]
+  },
+  {
+   "id": "aw",
+   "lower": "ă",
+   "upper": "Ă",
+   "sound": "á",
+   "color": "#57C757",
+   "words": [
+    "ang-ten",
+    "an-com",
+    "ran",
+    "khan"
+   ]
+  },
+  {
+   "id": "aa",
+   "lower": "â",
+   "upper": "Â",
+   "sound": "ớ",
+   "color": "#9292F2",
+   "words": [
+    "am-tra",
+    "am-nhac",
+    "cay",
+    "can"
+   ]
+  },
+  {
+   "id": "b",
+   "lower": "b",
+   "upper": "B",
+   "sound": "bờ",
+   "color": "#E6C737",
+   "words": [
+    "bo-1",
+    "bong",
+    "banh",
+    "buom"
+   ]
+  },
+  {
+   "id": "c",
+   "lower": "c",
+   "upper": "C",
+   "sound": "cờ",
+   "color": "#37AAE6",
+   "words": [
+    "ca",
+    "cua",
+    "cam",
+    "co-1"
+   ]
+  },
+  {
+   "id": "d",
+   "lower": "d",
+   "upper": "D",
+   "sound": "dờ",
+   "color": "#7FC757",
+   "words": [
+    "de-1",
+    "dua-1",
+    "dua-2",
+    "dep"
+   ]
+  },
+  {
+   "id": "dd",
+   "lower": "đ",
+   "upper": "Đ",
+   "sound": "đờ",
+   "color": "#9E8EF1",
+   "words": [
+    "den",
+    "du-du",
+    "dan",
+    "dong-ho"
+   ]
+  },
+  {
+   "id": "e",
+   "lower": "e",
+   "upper": "E",
+   "sound": "e",
+   "color": "#57C78B",
+   "words": [
+    "em-be",
+    "en",
+    "xe",
+    "kem"
+   ]
+  },
+  {
+   "id": "ee",
+   "lower": "ê",
+   "upper": "Ê",
+   "sound": "ê",
+   "color": "#EA65EC",
+   "words": [
+    "ech",
+    "be",
+    "de-2",
+    "ghe"
+   ]
+  },
+  {
+   "id": "g",
+   "lower": "g",
+   "upper": "G",
+   "sound": "gờ",
+   "color": "#37B4E6",
+   "words": [
+    "ga",
+    "gau",
+    "goi",
+    "guong"
+   ]
+  },
+  {
+   "id": "h",
+   "lower": "h",
+   "upper": "H",
+   "sound": "hờ",
+   "color": "#EE728A",
+   "words": [
+    "hoa",
+    "ho-1",
+    "hop-qua",
+    "ho-2"
+   ]
+  },
+  {
+   "id": "i",
+   "lower": "i",
+   "upper": "I",
+   "sound": "i",
+   "color": "#988EF1",
+   "words": [
+    "bi",
+    "vit",
+    "tim",
+    "chim"
+   ]
+  },
+  {
+   "id": "k",
+   "lower": "k",
+   "upper": "K",
+   "sound": "ca",
+   "color": "#E6A637",
+   "words": [
+    "keo-1",
+    "keo-2",
+    "kem",
+    "kien"
+   ]
+  },
+  {
+   "id": "l",
+   "lower": "l",
+   "upper": "L",
+   "sound": "lờ",
+   "color": "#43B05C",
+   "words": [
+    "la",
+    "le",
+    "luoc",
+    "leu"
+   ]
+  },
+  {
+   "id": "m",
+   "lower": "m",
+   "upper": "M",
+   "sound": "mờ",
+   "color": "#FF9F1C",
+   "words": [
+    "meo",
+    "mu",
+    "me",
+    "may-bay"
+   ]
+  },
+  {
+   "id": "n",
+   "lower": "n",
+   "upper": "N",
+   "sound": "nờ",
+   "color": "#EE7291",
+   "words": [
+    "no",
+    "nam",
+    "nen",
+    "non"
+   ]
+  },
+  {
+   "id": "o",
+   "lower": "o",
+   "upper": "O",
+   "sound": "o",
+   "color": "#57C775",
+   "words": [
+    "ong",
+    "tho",
+    "co-2",
+    "nho"
+   ]
+  },
+  {
+   "id": "oo",
+   "lower": "ô",
+   "upper": "Ô",
+   "sound": "ô",
+   "color": "#E69C37",
+   "words": [
+    "o-to",
+    "oc-sen",
+    "o-khoa",
+    "ong-hut"
+   ]
+  },
+  {
+   "id": "ow",
+   "lower": "ơ",
+   "upper": "Ơ",
+   "sound": "ơ",
+   "color": "#37D6E6",
+   "words": [
+    "ot",
+    "bo-2",
+    "no",
+    "co-1"
+   ]
+  },
+  {
+   "id": "p",
+   "lower": "p",
+   "upper": "P",
+   "sound": "pờ",
+   "color": "#9AC757",
+   "words": [
+    "pin",
+    "pi-a-no",
+    "cap",
+    "dep"
+   ]
+  },
+  {
+   "id": "q",
+   "lower": "q",
+   "upper": "Q",
+   "sound": "quờ",
+   "color": "#8E96F1",
+   "words": [
+    "quat",
+    "quan",
+    "qua",
+    "quyt"
+   ]
+  },
+  {
+   "id": "r",
+   "lower": "r",
+   "upper": "R",
+   "sound": "rờ",
+   "color": "#57C76F",
+   "words": [
+    "rua",
+    "ran",
+    "rang",
+    "ro"
+   ]
+  },
+  {
+   "id": "s",
+   "lower": "s",
+   "upper": "S",
+   "sound": "sờ",
+   "color": "#CF77EE",
+   "words": [
+    "sao",
+    "sua",
+    "sach",
+    "soc"
+   ]
+  },
+  {
+   "id": "t",
+   "lower": "t",
+   "upper": "T",
+   "sound": "tờ",
+   "color": "#37DFE6",
+   "words": [
+    "tom",
+    "tao",
+    "tai",
+    "tu"
+   ]
+  },
+  {
+   "id": "u",
+   "lower": "u",
+   "upper": "U",
+   "sound": "u",
+   "color": "#EE72A8",
+   "words": [
+    "ung",
+    "mu",
+    "tu",
+    "du-du"
+   ]
+  },
+  {
+   "id": "uw",
+   "lower": "ư",
+   "upper": "Ư",
+   "sound": "ư",
+   "color": "#8493F0",
+   "words": [
+    "su-tu",
+    "thu",
+    "trung",
+    "mut"
+   ]
+  },
+  {
+   "id": "v",
+   "lower": "v",
+   "upper": "V",
+   "sound": "vờ",
+   "color": "#E77E3C",
+   "words": [
+    "voi",
+    "vit",
+    "vi",
+    "vay"
+   ]
+  },
+  {
+   "id": "x",
+   "lower": "x",
+   "upper": "X",
+   "sound": "xờ",
+   "color": "#CB7BEF",
+   "words": [
+    "xe-dap",
+    "xoai",
+    "xo",
+    "xuc-xich"
+   ]
+  },
+  {
+   "id": "y",
+   "lower": "y",
+   "upper": "Y",
+   "sound": "i dài",
+   "color": "#B0C757",
+   "words": [
+    "y-ta",
+    "yem",
+    "chim-yen",
+    "yen-ngua"
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "a-aw-aa",
+   "letters": [
+    "a",
+    "aw",
+    "aa"
+   ],
+   "train": {
+    "a": [
+     "ao",
+     "ao-ca",
+     "anh",
+     "anh-trai"
+    ],
+    "aw": [
+     "ang-ten",
+     "an-com",
+     "ran",
+     "khan"
+    ],
+    "aa": [
+     "cay",
+     "can"
+    ]
+   }
+  },
+  {
+   "id": "b-c",
+   "letters": [
+    "b",
+    "c"
+   ],
+   "train": {
+    "b": [
+     "bo-1",
+     "bong",
+     "banh",
+     "buom"
+    ],
+    "c": [
+     "ca",
+     "cua",
+     "cam",
+     "co-1"
+    ]
+   }
+  },
+  {
+   "id": "d-dd",
+   "letters": [
+    "d",
+    "dd"
+   ],
+   "train": {
+    "d": [
+     "de-1",
+     "dua-1",
+     "dua-2",
+     "dep"
+    ],
+    "dd": [
+     "den",
+     "du-du",
+     "dan",
+     "dong-ho"
+    ]
+   }
+  },
+  {
+   "id": "e-ee",
+   "letters": [
+    "e",
+    "ee"
+   ],
+   "train": {
+    "e": [
+     "em-be",
+     "en",
+     "xe",
+     "kem"
+    ],
+    "ee": [
+     "ech",
+     "be",
+     "de-2",
+     "ghe"
+    ]
+   }
+  },
+  {
+   "id": "g-h",
+   "letters": [
+    "g",
+    "h"
+   ],
+   "train": {
+    "g": [
+     "ga",
+     "gau",
+     "goi",
+     "guong"
+    ],
+    "h": [
+     "hoa",
+     "ho-1",
+     "hop-qua",
+     "ho-2"
+    ]
+   }
+  },
+  {
+   "id": "i-k",
+   "letters": [
+    "i",
+    "k"
+   ],
+   "train": {
+    "i": [
+     "bi",
+     "vit",
+     "tim",
+     "chim"
+    ],
+    "k": [
+     "keo-1",
+     "keo-2",
+     "kem"
+    ]
+   }
+  },
+  {
+   "id": "l-m",
+   "letters": [
+    "l",
+    "m"
+   ],
+   "train": {
+    "l": [
+     "la",
+     "le",
+     "luoc",
+     "leu"
+    ],
+    "m": [
+     "meo",
+     "mu",
+     "me",
+     "may-bay"
+    ]
+   }
+  },
+  {
+   "id": "n-o",
+   "letters": [
+    "n",
+    "o"
+   ],
+   "train": {
+    "n": [
+     "no",
+     "nam",
+     "nen"
+    ],
+    "o": [
+     "tho",
+     "co-2",
+     "bo-1"
+    ]
+   }
+  },
+  {
+   "id": "oo-ow",
+   "letters": [
+    "oo",
+    "ow"
+   ],
+   "train": {
+    "oo": [
+     "o-to",
+     "oc-sen",
+     "o-khoa",
+     "ong-hut"
+    ],
+    "ow": [
+     "ot",
+     "bo-2",
+     "no",
+     "co-1"
+    ]
+   }
+  },
+  {
+   "id": "p-q",
+   "letters": [
+    "p",
+    "q"
+   ],
+   "train": {
+    "p": [
+     "pin",
+     "pi-a-no",
+     "cap",
+     "dep"
+    ],
+    "q": [
+     "quat",
+     "quan",
+     "qua",
+     "quyt"
+    ]
+   }
+  },
+  {
+   "id": "r-s",
+   "letters": [
+    "r",
+    "s"
+   ],
+   "train": {
+    "r": [
+     "rua",
+     "ran",
+     "rang",
+     "ro"
+    ],
+    "s": [
+     "sao",
+     "sua",
+     "sach",
+     "soc"
+    ]
+   }
+  },
+  {
+   "id": "t-u",
+   "letters": [
+    "t",
+    "u"
+   ],
+   "train": {
+    "t": [
+     "tom",
+     "tao",
+     "tai"
+    ],
+    "u": [
+     "ung",
+     "mu",
+     "du-du"
+    ]
+   }
+  },
+  {
+   "id": "uw-v",
+   "letters": [
+    "uw",
+    "v"
+   ],
+   "train": {
+    "uw": [
+     "su-tu",
+     "thu",
+     "trung",
+     "mut"
+    ],
+    "v": [
+     "voi",
+     "vit",
+     "vi",
+     "vay"
+    ]
+   }
+  },
+  {
+   "id": "x-y",
+   "letters": [
+    "x",
+    "y"
+   ],
+   "train": {
+    "x": [
+     "xe-dap",
+     "xoai",
+     "xo",
+     "xuc-xich"
+    ],
+    "y": [
+     "y-ta",
+     "yem",
+     "chim-yen",
+     "yen-ngua"
+    ]
+   }
+  }
+ ]
+}
