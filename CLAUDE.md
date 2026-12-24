@@ -2,12 +2,12 @@
 
 Web giúp bé 4–6 tuổi nhận mặt, nghe, đọc theo và tô 29 chữ cái tiếng Việt, mỗi chữ 8 bước chơi ngắn.
 
-`overview.md` là đặc tả gốc. Đọc phần liên quan trước khi làm một màn hình hoặc nhập nội dung (từ vựng, thứ tự nét, lời đọc, prompt ảnh). File này chỉ ghi các quy tắc luôn phải giữ; nếu hai file mâu thuẫn, hỏi lại người dùng.
+`overview.md` là đặc tả gốc. Đọc phần liên quan trước khi làm một màn hình hoặc nhập nội dung (từ vựng, thứ tự nét, lời đọc, prompt ảnh). File này chỉ ghi các quy tắc luôn phải giữ; nếu mâu thuẫn, ưu tiên bảng "Đã chốt" trong `PLAN.md`, rồi đến file này.
 
 ## Trạng thái
 
 - Chưa có mã nguồn. Khi khởi tạo dự án, bổ sung các lệnh chạy, build và test thật vào file này.
-- Thứ tự làm: trọn bài L – M đủ 8 bước → cho bé chơi thử → giáo viên duyệt nội dung → nhân ra 14 bài → thu giọng thật → phần đánh vần. Không làm trước các bài khác khi L – M chưa xong.
+- `PLAN.md` là kế hoạch code đã chốt: đủ 29 chữ, bản cho gia đình. Khi được lệnh code, làm hết các giai đoạn theo đó, không dừng để hỏi. Vẫn làm xong bài L – M trước rồi mới nhân rộng; phần đánh vần để sau.
 
 ## Ràng buộc phạm vi
 
@@ -26,7 +26,9 @@ Web giúp bé 4–6 tuổi nhận mặt, nghe, đọc theo và tô 29 chữ cái
 
 ```text
 src/
-  data/letters.json    29 chữ: âm đọc, màu, từ vựng, nét
+  data/letters.json    29 chữ: âm đọc, màu, từ vựng
+  data/words.json      107 từ: tên tệp, nguồn hình
+  data/strokes/        đường tâm nét, mỗi chữ một tệp
   lib/tracer.ts        bộ tô chữ
   lib/audio.ts         giọng đọc, nhạc, tiếng động
   lib/progress.ts      tiến độ
@@ -99,10 +101,10 @@ Hình dùng WebP. Giọng đọc MP3 một kênh, 64 kbps, cắt khoảng lặng
 - Mở bài, tắt mạng, bài vẫn đủ hình và tiếng.
 - Danh sách nghiệm thu đầy đủ nằm ở `overview.md`.
 
-## Chưa chốt, hỏi trước khi làm
+## Bản tạm, cần người duyệt
 
-- Dùng cho trường hay gia đình (bản cho trường nên bỏ hẳn phần đánh vần); giọng Bắc hay Nam; quyền dùng hình thỏ mẫu.
-- Bước 6 với chữ chỉ có một nét (O, C, l in thường): chưa có cách chơi.
-- Bước 8: bài A Ă Â có 3 chữ nhưng đặc tả chỉ có 2 toa; "Tủ" thuộc cả T và U; "Nho" xếp cho O nhưng bắt đầu bằng N.
-- Màu riêng của 27 chữ còn lại, ngoài L `#43B05C` và M `#FF9F1C`.
-- Từ vựng, cách đọc (nhất là K, P, Q, Y) và thứ tự nét là bản nháp, cần giáo viên duyệt. Không tự sửa.
+Các quyết định thiết kế đã chốt nằm trong `PLAN.md`. Những phần sau là bản tạm:
+
+- Giọng máy `edge-tts` chỉ để thử, phải thay bằng giọng thật hoặc giọng có quyền thương mại trước khi phát hành. Giữ nguyên tên tệp khi thay.
+- Mascot và nền SVG sẽ được thay bằng ảnh WebP khi có.
+- Từ vựng, cách đọc (nhất là K, P, Q, Y) và thứ tự nét cần giáo viên duyệt. Không tự sửa; ghi chỗ nghi ngờ vào `BAO-CAO.md`.

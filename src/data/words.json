@@ -1,0 +1,415 @@
+{
+ "ao": {
+  "text": "Áo",
+  "fluent": "T-shirt"
+ },
+ "ao-ca": {
+  "text": "Ao cá"
+ },
+ "anh": {
+  "text": "Ảnh",
+  "fluent": "Framed picture"
+ },
+ "anh-trai": {
+  "text": "Anh trai",
+  "fluent": "Boy"
+ },
+ "ang-ten": {
+  "text": "Ăng-ten",
+  "fluent": "Satellite antenna"
+ },
+ "an-com": {
+  "text": "Ăn cơm",
+  "fluent": "Cooked rice"
+ },
+ "ran": {
+  "text": "Rắn",
+  "fluent": "Snake"
+ },
+ "khan": {
+  "text": "Khăn"
+ },
+ "am-tra": {
+  "text": "Ấm trà",
+  "fluent": "Teapot"
+ },
+ "am-nhac": {
+  "text": "Âm nhạc",
+  "fluent": "Musical notes"
+ },
+ "cay": {
+  "text": "Cây",
+  "fluent": "Deciduous tree"
+ },
+ "can": {
+  "text": "Cân",
+  "fluent": "Balance scale"
+ },
+ "bo-1": {
+  "text": "Bò",
+  "fluent": "Cow"
+ },
+ "bong": {
+  "text": "Bóng",
+  "fluent": "Soccer ball"
+ },
+ "banh": {
+  "text": "Bánh",
+  "fluent": "Birthday cake"
+ },
+ "buom": {
+  "text": "Bướm",
+  "fluent": "Butterfly"
+ },
+ "ca": {
+  "text": "Cá",
+  "fluent": "Tropical fish"
+ },
+ "cua": {
+  "text": "Cua",
+  "fluent": "Crab"
+ },
+ "cam": {
+  "text": "Cam",
+  "fluent": "Tangerine"
+ },
+ "co-1": {
+  "text": "Cờ",
+  "fluent": "Triangular flag"
+ },
+ "de-1": {
+  "text": "Dê",
+  "fluent": "Goat"
+ },
+ "dua-1": {
+  "text": "Dừa",
+  "fluent": "Coconut"
+ },
+ "dua-2": {
+  "text": "Dứa",
+  "fluent": "Pineapple"
+ },
+ "dep": {
+  "text": "Dép",
+  "fluent": "Thong sandal"
+ },
+ "den": {
+  "text": "Đèn",
+  "fluent": "Light bulb"
+ },
+ "du-du": {
+  "text": "Đu đủ"
+ },
+ "dan": {
+  "text": "Đàn",
+  "fluent": "Guitar"
+ },
+ "dong-ho": {
+  "text": "Đồng hồ",
+  "fluent": "Alarm clock"
+ },
+ "em-be": {
+  "text": "Em bé",
+  "fluent": "Baby"
+ },
+ "en": {
+  "text": "Én"
+ },
+ "xe": {
+  "text": "Xe",
+  "fluent": "Motor scooter"
+ },
+ "kem": {
+  "text": "Kem",
+  "fluent": "Soft ice cream"
+ },
+ "ech": {
+  "text": "Ếch",
+  "fluent": "Frog"
+ },
+ "be": {
+  "text": "Bê",
+  "fluent": "Cow face"
+ },
+ "de-2": {
+  "text": "Dế",
+  "fluent": "Cricket"
+ },
+ "ghe": {
+  "text": "Ghế",
+  "fluent": "Chair"
+ },
+ "ga": {
+  "text": "Gà",
+  "fluent": "Rooster"
+ },
+ "gau": {
+  "text": "Gấu",
+  "fluent": "Bear"
+ },
+ "goi": {
+  "text": "Gối"
+ },
+ "guong": {
+  "text": "Gương",
+  "fluent": "Mirror"
+ },
+ "hoa": {
+  "text": "Hoa",
+  "fluent": "Sunflower"
+ },
+ "ho-1": {
+  "text": "Hổ",
+  "fluent": "Tiger"
+ },
+ "hop-qua": {
+  "text": "Hộp quà",
+  "fluent": "Wrapped gift"
+ },
+ "ho-2": {
+  "text": "Hồ"
+ },
+ "bi": {
+  "text": "Bi"
+ },
+ "vit": {
+  "text": "Vịt",
+  "fluent": "Duck"
+ },
+ "tim": {
+  "text": "Tim",
+  "fluent": "Red heart"
+ },
+ "chim": {
+  "text": "Chim",
+  "fluent": "Bird"
+ },
+ "keo-1": {
+  "text": "Kéo",
+  "fluent": "Scissors"
+ },
+ "keo-2": {
+  "text": "Kẹo",
+  "fluent": "Candy"
+ },
+ "kien": {
+  "text": "Kiến",
+  "fluent": "Ant"
+ },
+ "la": {
+  "text": "Lá",
+  "fluent": "Leaf fluttering in wind"
+ },
+ "le": {
+  "text": "Lê",
+  "fluent": "Pear"
+ },
+ "luoc": {
+  "text": "Lược",
+  "fluent": "Hair pick"
+ },
+ "leu": {
+  "text": "Lều",
+  "fluent": "Tent"
+ },
+ "meo": {
+  "text": "Mèo",
+  "fluent": "Cat"
+ },
+ "mu": {
+  "text": "Mũ",
+  "fluent": "Billed cap"
+ },
+ "me": {
+  "text": "Mẹ",
+  "fluent": "Woman"
+ },
+ "may-bay": {
+  "text": "Máy bay",
+  "fluent": "Airplane"
+ },
+ "no": {
+  "text": "Nơ",
+  "fluent": "Ribbon"
+ },
+ "nam": {
+  "text": "Nấm",
+  "fluent": "Mushroom"
+ },
+ "nen": {
+  "text": "Nến",
+  "fluent": "Candle"
+ },
+ "non": {
+  "text": "Nón"
+ },
+ "ong": {
+  "text": "Ong",
+  "fluent": "Honeybee"
+ },
+ "tho": {
+  "text": "Thỏ",
+  "fluent": "Rabbit"
+ },
+ "co-2": {
+  "text": "Cỏ"
+ },
+ "nho": {
+  "text": "Nho",
+  "fluent": "Grapes"
+ },
+ "o-to": {
+  "text": "Ô tô",
+  "fluent": "Automobile"
+ },
+ "oc-sen": {
+  "text": "Ốc sên",
+  "fluent": "Snail"
+ },
+ "o-khoa": {
+  "text": "Ổ khóa",
+  "fluent": "Locked"
+ },
+ "ong-hut": {
+  "text": "Ống hút",
+  "fluent": "Cup with straw"
+ },
+ "ot": {
+  "text": "Ớt",
+  "fluent": "Hot pepper"
+ },
+ "bo-2": {
+  "text": "Bơ",
+  "fluent": "Avocado"
+ },
+ "pin": {
+  "text": "Pin",
+  "fluent": "Battery"
+ },
+ "pi-a-no": {
+  "text": "Pi-a-nô",
+  "fluent": "Musical keyboard"
+ },
+ "cap": {
+  "text": "Cặp",
+  "fluent": "Backpack"
+ },
+ "quat": {
+  "text": "Quạt",
+  "fluent": "Folding hand fan"
+ },
+ "quan": {
+  "text": "Quần",
+  "fluent": "Jeans"
+ },
+ "qua": {
+  "text": "Quà",
+  "fluent": "Wrapped gift"
+ },
+ "quyt": {
+  "text": "Quýt"
+ },
+ "rua": {
+  "text": "Rùa",
+  "fluent": "Turtle"
+ },
+ "rang": {
+  "text": "Răng",
+  "fluent": "Tooth"
+ },
+ "ro": {
+  "text": "Rổ",
+  "fluent": "Basket"
+ },
+ "sao": {
+  "text": "Sao",
+  "fluent": "Star"
+ },
+ "sua": {
+  "text": "Sữa",
+  "fluent": "Glass of milk"
+ },
+ "sach": {
+  "text": "Sách",
+  "fluent": "Books"
+ },
+ "soc": {
+  "text": "Sóc",
+  "fluent": "Chipmunk"
+ },
+ "tom": {
+  "text": "Tôm",
+  "fluent": "Shrimp"
+ },
+ "tao": {
+  "text": "Táo",
+  "fluent": "Red apple"
+ },
+ "tai": {
+  "text": "Tai",
+  "fluent": "Ear"
+ },
+ "tu": {
+  "text": "Tủ"
+ },
+ "ung": {
+  "text": "Ủng",
+  "fluent": "Womans boot"
+ },
+ "su-tu": {
+  "text": "Sư tử",
+  "fluent": "Lion"
+ },
+ "thu": {
+  "text": "Thư",
+  "fluent": "Envelope"
+ },
+ "trung": {
+  "text": "Trứng",
+  "fluent": "Egg"
+ },
+ "mut": {
+  "text": "Mứt"
+ },
+ "voi": {
+  "text": "Voi",
+  "fluent": "Elephant"
+ },
+ "vi": {
+  "text": "Ví",
+  "fluent": "Purse"
+ },
+ "vay": {
+  "text": "Váy",
+  "fluent": "Dress"
+ },
+ "xe-dap": {
+  "text": "Xe đạp",
+  "fluent": "Bicycle"
+ },
+ "xoai": {
+  "text": "Xoài",
+  "fluent": "Mango"
+ },
+ "xo": {
+  "text": "Xô",
+  "fluent": "Bucket"
+ },
+ "xuc-xich": {
+  "text": "Xúc xích",
+  "fluent": "Hot dog"
+ },
+ "y-ta": {
+  "text": "Y tá",
+  "fluent": "Woman health worker"
+ },
+ "yem": {
+  "text": "Yếm"
+ },
+ "chim-yen": {
+  "text": "Chim yến"
+ },
+ "yen-ngua": {
+  "text": "Yên ngựa"
+ }
+}

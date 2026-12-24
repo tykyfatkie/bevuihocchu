@@ -1,0 +1,11 @@
+node_modules
+dist
+.venv
+.cache
+test-results
+playwright-report
+*.log
+.claude/settings.local.json
+# PNG goc cua mascot va nen, moi tep khoang 2 MB
+public/img/mascot/*.png
+public/img/scene/*.png
